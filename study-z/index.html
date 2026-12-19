@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>个人学习室 · Lianghong</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f5f4ee;display:grid;place-items:center;min-height:100vh;min-height:100dvh;font:16px/1.6 system-ui;color:#163740;padding:16px}main{width:min(100%,425px);background:white;box-shadow:0 14px 52px #17383c12;border-radius:22px;overflow:hidden}header{background:#10333c;padding:28px;color:white}small{color:#ffce70;letter-spacing:2px}h1{font-size:27px;margin:6px 0}form{padding:24px}input,button{border:1px solid #c1d6d6;padding:13px 10px;font:inherit;width:100%;border-radius:9px;margin:8px 0}button{background:#056b65;color:white;font-weight:600;cursor:pointer}p{font-size:14px;color:#456368;margin:8px 0}</style>
+<main><header><small>LIANGHONG　/　STUDY</small><h1>个人学习室</h1>私享资料 · 仅限本人使用</header><form><label>访问码<input type="password" required autocomplete="current-password" autocapitalize="off" spellcheck="false" placeholder="输入或粘贴访问码"></label><button>打开学习页</button><p role="status">也可以使用专属二维码直接打开。首次加载图片需要一点时间。</p></form></main>
+<script>
+(()=>{
+const form=document.querySelector('form'),status=document.querySelector('p'),button=document.querySelector('button'),input=document.querySelector('input'),notes=location.search==='?notes';
+let code='';
+if(location.hash.startsWith('#k=')){code=location.hash.slice(3);history.replaceState(null,'',location.pathname+location.search)}
+else try{code=sessionStorage.getItem('studyAccess')||localStorage.getItem('studyAccess')||''}catch{}
+const hash=location.hash;
+async function openPage(s){
+ if(!crypto.subtle){status.textContent='请在支持 HTTPS 的浏览器中打开。';return}
+ if(!/^[\w-]{43}$/.test(s)){status.textContent='请检查访问码是否完整。';return}
+ button.disabled=true;status.textContent='正在读取加密资料…';
+ let buf;
+ try{
+ const res=await fetch(notes?'af31f0e5786c6500.bin':'3740c20a6aed9eed.bin');if(!res.ok)throw Error();
+ buf=await res.arrayBuffer()
+ }catch{status.textContent='资料加载失败，请检查网络后重试。';button.disabled=false;return}
+ try{
+ const bytes=Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')+'='),x=>x.charCodeAt(0));
+ const key=await crypto.subtle.importKey('raw',bytes,'AES-GCM',false,['decrypt']);
+ const raw=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(buf,0,12)},key,new Uint8Array(buf,12));
+ const [source,pics]=JSON.parse(new TextDecoder().decode(raw));
+ const html=source.replace(/@@PICTURE(\d+)@@/g,(_,i)=>pics[i]);
+ try{sessionStorage.setItem('studyAccess',s)}catch{}
+ window.studyToken=s;
+ document.open();document.write(html);document.close();
+ if(hash)requestAnimationFrame(()=>document.getElementById(hash.slice(1))?.scrollIntoView());
+ }catch{status.textContent='无法打开，请重新扫码或核对访问码。';button.disabled=false}
+}
+form.onsubmit=e=>{e.preventDefault();openPage(input.value.trim())};
+if(code)openPage(code)
+})();
+</script></html>
