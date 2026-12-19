@@ -1,0 +1,165 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<script>
+try{localStorage.removeItem('studyAccess');sessionStorage.removeItem('studyAccess')}catch{}
+if(location.hash.startsWith('#k='))history.replaceState(null,'',location.pathname);
+if(location.search==='?notes')location.replace('notes.html');
+document.addEventListener('error',event=>{
+ const img=event.target;if(!(img instanceof HTMLImageElement)||!img.hasAttribute('src'))return;
+ img.alt='图片加载失败，点此重试';img.style.cursor='pointer';
+ img.addEventListener('click',e=>{e.stopPropagation();e.preventDefault();img.src=img.src.split('?')[0]+'?retry='+Date.now()},{capture:true,once:true});
+},true)
+</script><style>img[loading]{height:auto;background:#e5ebe7;max-width:100%;object-fit:contain}</style><meta name="viewport" content="width=device-width,initial-scale=1"><title>Z叠3.0 现场学习笔记</title><style>
+*{box-sizing:border-box}body{font:16px/1.75 system-ui,sans-serif;background:#f4f5f1;color:#172824;margin:0}header{background:#193b34;color:#f3f6ec;padding:44px max(6vw,20px)}header p{max-width:810px}h1{font-size:clamp(27px,4vw,44px);line-height:1.2;margin:0}main{max-width:1120px;margin:auto;padding:18px 22px 48px}h2{margin:38px 0 12px;border-bottom:1px solid #b5c3b8;padding-bottom:6px}h3{margin-top:22px}p{margin:10px 0}.route{background:#dfeade;padding:14px 18px;margin:12px 0;border-left:4px solid #347864;font-weight:650}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}figure{margin:12px 0;background:white;border:1px solid #dce4d9;padding:9px}img{display:block;width:100%;height:auto;object-fit:contain}figcaption{font-size:14px;margin:7px 4px 0}.table{overflow:auto}table{border-collapse:collapse;width:100%;background:white}th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #dde5dc}th{background:#e1ebe0}td:first-child{min-width:130px;font-weight:650}nav a{margin-right:14px;color:#1b6351}summary{cursor:pointer}footer{margin-top:26px;color:#4b6057;font-size:14px}@media print{header{padding:15px;color:black;background:white}main{padding:0}figure,tr{break-inside:avoid}nav{display:none}}
+</style></head><body>
+<header><h1>Z叠3.0 机构与热压界面</h1><p>从正负极片和隔膜如何汇合，跟到极芯怎样分切、预热、热压、检测和下料。图注保留原始文件名与时间，便于回看。</p></header>
+<main><nav aria-label="目录"><a href="#stack">叠片台</a><a href="#press">热压线</a><a href="#hmi">操作界面</a><a href="#quality">质量与故障</a><a href="#timeline">现场回看</a></nav>
+<h2 id="stack">1　叠片机的三路物料与三个叠台</h2>
+<div class="route">正极片 → 正极搬运与纠偏 ┐<br>隔膜卷 → 放卷与横移　　├→ 交替叠片 → 隔膜留尾热切 → 极芯传递与旋转 → 热压机交接<br>负极片 → 负极搬运与纠偏 ┘</div>
+<p>课件列出叠片台1、2、3和共用的叠片极芯下料机构。三个叠台的前八项工位功能相同，俯视图上正负极位于两侧。这支持把它理解成三套重复的叠片机构，共用下料接口。视频尚不足以还原三个叠台的运行节拍和下料调度。</p>
+<figure><img loading="lazy" decoding="async" alt="IMG_9625.jpeg｜三套叠台在整机上的位置。图上方是负极侧，下方是正极侧。" width="1486" height="940" src="images/c4afa6f54a36ec78a7da.jpg"><figcaption>IMG_9625.jpeg｜三套叠台在整机上的位置。图上方是负极侧，下方是正极侧。</figcaption></figure>
+<div class="table"><table><thead><tr><th>工位</th><th>动作与交接</th><th>学习时观察什么</th></tr></thead><tbody>
+<tr><td>正、负极搬运</td><td>各自从切断皮带取片，送纠偏台。纠偏后台面上的片送到排废料盘或叠台。</td><td>区分取片、松片和片到位确认。课件的控制计划提到叠片吸板真空，具体吸附点与真空反馈地址仍待确认。</td></tr>
+<tr><td>正、负极纠偏</td><td>在单片进入叠台前校正位置。</td><td>把极片的位置偏差与吸板放片后的二次滑移分开看。现场有多画面视觉屏，镜头与叠台、极性的对应关系待确认。</td></tr>
+<tr><td>隔膜放卷、横移</td><td>卷料经放卷机构连续释放，横移机构配合换边，使隔膜在正负极之间形成 Z 形折返。</td><td>放卷张力影响膜的松紧，横移与放片的相对时序影响折返点。两者都值得对照隔膜褶皱的位置。</td></tr>
+<tr><td>叠片台</td><td>让正、负极片交替进入堆叠，隔膜隔在相邻的正负极之间。</td><td>结合课件里的吸板真空、压爪平行度、叠片层数和对齐要求，理解每次放片后由什么保持片的位置。</td></tr>
+<tr><td>隔膜热切</td><td>处理叠片完成后的隔膜留尾。</td><td>识别热切位置和隔膜尾端。热压段 T20 分切的对象是极芯，现场界面里还有切刀前后除尘轴。</td></tr>
+<tr><td>极芯下料</td><td>对叠完的极芯进行传递、旋转并取到热压段磁悬浮分切接口。</td><td>追踪取料端、承接载具和夹持状态。实际交换次序需连续动作或 PLC 步序确认。</td></tr>
+</tbody></table></div>
+<p>可用一个循环来读动作关系。极片准备并纠偏 → 放入叠台 → 压持已有层 → 隔膜换边 → 另一极性放片 → 重复。这个循环表达的是功能依赖。压爪具体何时打开、吸板何时松开、叠台每层如何补偿高度，资料未显示完整动作时序。</p>
+<p>依据 IMG_9623.jpeg、IMG_9625.jpeg、IMG_9626.jpeg、IMG_9629.jpeg、IMG_9820.jpeg、IMG_9834–9836。</p>
+
+<h2 id="press">2　热压段的工位、执行件与检测件</h2>
+<div class="route">磁悬浮载具接驳 → 极芯分切 → 贴胶打码 → 载具下料与搬运 → 电磁预热 → 热压 → 检测与分流 → 下料</div>
+<p>此图简化了横移、换层和并列分支。编号按现场 HMI 记，课件中三位编号的 T070 对应界面 T70。磁悬浮下料搬运例外，课件主视图标 T040，课件工位清单和现场 HMI 均对应 T50，现场 T40 则是极耳焊接。极耳焊接和高压冲击有工位入口，资料尚不足以确认每种产品配方的启用条件。</p>
+<div class="table"><table><thead><tr><th>现场工位</th><th>机械、控制与物料</th><th>证据</th></tr></thead><tbody>
+<tr><td>T10 磁悬浮接驳</td><td>磁悬浮载具负责运送极芯。上、下料侧有接驳升降主从伺服及正负极压爪抬升轴。课件图另标有载具定位传感器、光栅尺或读头，以及开夹前后极芯检测。载具移动、夹爪开合和物料存在各有对应机构或反馈。</td><td>IMG_9702–9703、IMG_9709、IMG_9786.MOV 00:39</td></tr>
+<tr><td>T20 极芯分切</td><td>课件产品图画出并列极芯经过分切成为单件，再贴胶。界面列出分切横移、载具盖板升降主从轴、切刀前后除尘轴。课件机构图还画出盖板真空与切刀除尘风速仪。</td><td>IMG_9700、IMG_9704、IMG_9786.MOV 00:39</td></tr>
+<tr><td>T30 贴胶打码</td><td>轴表将前、后贴胶分别拆成横移和升降。同属一个工位的横移轴、升降轴分别负责移动到作业位置和接近工件。</td><td>IMG_9695、IMG_9786.MOV 00:39</td></tr>
+<tr><td>T50 与侧搬运</td><td>磁悬浮端下料设搬运夹爪、横移和升降，课件还画了四层缓存货架，每层有压紧与推出机构。正极侧 T60 的课件出现分层电爪，负极侧也有前后搬运机构。缓存负责暂存和交接，预热负责改变极芯热状态。</td><td>IMG_9713、IMG_9719、IMG_9752</td></tr>
+<tr><td>T70／80／90 电磁预热</td><td>流程图画成三条并列分支。课件详图的预热1由四层同构机构组成，标有各层极芯压紧气缸、导磁体升降与红外热像仪。HMI 也把 T70 与 T80 各自列为四层。热像仪对应预热温度观察，极芯压紧气缸负责机械夹持。</td><td>IMG_9695、IMG_9700、IMG_9716、IMG_9785.MOV 00:36</td></tr>
+<tr><td>T110／120 热压机构</td><td>流程图画成两条并列分支。机构图可见主从轴压力传感器、各层压板气缸、铁氟龙绷紧气缸与槽型光电、配重气缸和相应比例阀。学习时沿三条路径看：主从轴与测力，压板气缸与夹持，铁氟龙绷紧与到位检测。</td><td>IMG_9695、IMG_9700、IMG_9718</td></tr>
+<tr><td>T150 测厚、称重、外观</td><td>课件画出四层测厚传感器与逐层压紧气缸，另有称重压力传感器、侧面及外观相机。HMI 的厚度历史页以第1层至第4层为列。</td><td>IMG_9724、IMG_9779.MOV 01:22、IMG_9784.MOV 00:29</td></tr>
+<tr><td>T160 下料</td><td>课件图能找到下料搬运夹爪、缓存极芯检测，以及 OK／NG 分流；现场短片能看到末端长导轨与移载区域。</td><td>IMG_9700、IMG_9729、IMG_9817.MOV 00:01–00:06</td></tr>
+</tbody></table></div>
+<div class="grid">
+<figure><img loading="lazy" decoding="async" alt="IMG_9716.JPG｜预热四层结构、压紧气缸与红外热像仪。" width="1492" height="940" src="images/d764456fb37dd909f76d.jpg"><figcaption>IMG_9716.JPG｜预热四层结构、压紧气缸与红外热像仪。</figcaption></figure>
+<figure><img loading="lazy" decoding="async" alt="IMG_9718.jpeg｜热压机构、单层局部和主从轴压力传感器。" width="1500" height="827" src="images/239f7184f2325c897a60.jpg"><figcaption>IMG_9718.jpeg｜热压机构、单层局部和主从轴压力传感器。</figcaption></figure>
+<figure><img loading="lazy" decoding="async" alt="IMG_9724.jpeg｜测厚、称重、外观检测的机构关系。" width="1327" height="940" src="images/3eaa8436ed03271fc930.jpg"><figcaption>IMG_9724.jpeg｜测厚、称重、外观检测的机构关系。</figcaption></figure>
+</div>
+
+<h2 id="hmi">3　把热压触屏和机械机构对应起来</h2>
+<div class="table"><table><thead><tr><th>页面</th><th>可以从画面读出什么</th><th>视频</th></tr></thead><tbody>
+<tr><td>主页面</td><td>整机布局、工位状态、产量和提示报警。该段图例蓝色为不在初始位、橙色为准备、绿色为运行、红色为错误。录像显示的是当时的调机状态。</td><td>IMG_9787.MOV 约 00:33</td></tr>
+<tr><td>伺服参数设定菜单</td><td>工位和轴一一对应。如 T20-KE11 是分切横移，KE12／KE13 是载具盖板升降主／从轴。</td><td>IMG_9786.MOV 约 00:39</td></tr>
+<tr><td>测厚称重外观工位</td><td>左侧排列各层压紧气缸和搬运夹爪，右侧是当前厚度与最近10次数据。页面中还有搬运升降伺服、测厚标志位、测厚参数和测厚标定。</td><td>IMG_9779.MOV 约 01:22、IMG_9784.MOV 约 00:29</td></tr>
+<tr><td>测厚平台电气比例阀</td><td>逐层显示气压上下限、数字量上下限、气压设定值和数字量实时值。数字量描述控制信号范围，与压力传感器的实时力值、测厚传感器结果分别理解。</td><td>IMG_9779.MOV 约 00:09</td></tr>
+<tr><td>压力与测厚标定</td><td>压力侧能读到各通道实时值、清零、零点、增益、量程及标定状态。测厚侧能读到传感器实时值、标准块厚度、实时厚度和报警标识。两组标定分别关系到测量载荷和厚度读数。</td><td>IMG_9784.MOV 约 00:53</td></tr>
+<tr><td>MES 极芯数据</td><td>T70／T80 预热的各层记录有无极芯、叠片结果、流水码、二维码与叠片台号。工位与层号指向后段位置，叠片台号指向上游来源。</td><td>IMG_9785.MOV 约 00:36</td></tr>
+</tbody></table></div>
+<div class="grid">
+<figure><img loading="lazy" decoding="async" alt="现场 T150 页｜气缸、夹爪与测厚记录同屏。" width="1305" height="680" src="images/d44a880d2069f77ae24d.jpg"><figcaption>现场 T150 页｜气缸、夹爪与测厚记录同屏。</figcaption></figure>
+<figure><img loading="lazy" decoding="async" alt="现场测厚比例阀页｜按层读取控制参数。" width="1110" height="534" src="images/b21621119597882ac14c.jpg"><figcaption>现场测厚比例阀页｜按层读取控制参数。</figcaption></figure>
+<figure><img loading="lazy" decoding="async" alt="现场 MES 页｜按工位与层号组织极芯信息。" width="875" height="532" src="images/8fadd6440f713cdac860.jpg"><figcaption>现场 MES 页｜按工位与层号组织极芯信息。</figcaption></figure>
+</div>
+<p><strong>以 T150 为例理解信号链。</strong>界面上的气压设定对应比例阀的控制，比例阀改变压紧气缸供气，夹具约束极芯后，由测厚传感器给出厚度。把<strong>命令、到位反馈、载荷反馈、厚度结果</strong>当作四个独立问题。某层有厚度读数时，还要结合有料状态和标定状态才能解释这条数据。画面中的具体数值只反映录制时的显示。产品允差与标定要求要核对对应机台、产品的受控文件。</p>
+
+<h2 id="quality">4　从不良现象反推该看哪段机构</h2>
+<p>下表是基于机构与课件编排的排查假设。照片中的不良样本没有与某一台、某一层的故障记录一一对应。</p>
+<div class="table"><table><thead><tr><th>现象</th><th>先找哪一层证据</th><th>如何缩小范围</th></tr></thead><tbody>
+<tr><td>极片偏移、上翘漏黑</td><td>对比进叠台前纠偏结果、叠后边缘、搬运后边缘。</td><td>若偏移在交接后才出现，优先对照夹持、吸附与交接前后的极芯姿态；若进入叠台前已出现，回查单片定位。</td></tr>
+<tr><td>隔膜褶皱、热切拉丝</td><td>看褶皱在折边、膜尾还是面内；对照隔膜横移与留尾热切位置。</td><td>固定折边反复起皱，可先查对应换向和保持动作；只出现在膜尾，可先看切断瞬间的膜尾状态和热切机构。</td></tr>
+<tr><td>某一层厚度持续偏离</td><td>对照 T150 的分层历史、压力与厚度标定状态，再看 MES 中的来源台号。</td><td>固定 T150 层号偏移时先核对该层压紧、测量和数据状态。若随来源叠台转移，再回溯上游叠片与热压记录。</td></tr>
+<tr><td>极耳折损、异物或隔膜破洞</td><td>用工序间的外观记录查最早出现的位置。</td><td>先确认缺陷在来料就存在，还是在切断、搬运、贴胶或热压后才出现。根据首次出现的位置缩小机构范围。</td></tr>
+</tbody></table></div>
+<p>依据 IMG_9828、IMG_9829 的不良图谱，以及 IMG_9834–9836 的控制计划照片。与机械最直接相关的几个管控项是切断外观与毛刺、隔膜张力、吸板真空、压爪平行度、极片对齐度和隔膜包覆量。</p>
+
+<h2 id="timeline">5　现场回看索引</h2>
+<div class="grid">
+<figure><img loading="lazy" decoding="async" alt="IMG_9819.MOV 00:05｜卷材、卷轴与上方辊组。另见 IMG_9805.MOV 00:04–00:14、IMG_9808.MOV 00:02–00:11。" width="529" height="940" src="images/2cd462ddb40ab9b007fe.jpg"><figcaption>IMG_9819.MOV 00:05｜卷材、卷轴与上方辊组。另见 IMG_9805.MOV 00:04–00:14、IMG_9808.MOV 00:02–00:11。</figcaption></figure>
+<figure><img loading="lazy" decoding="async" alt="IMG_9819.MOV 00:45｜宽平台、上方机构与下方结构。可与 IMG_9809.MOV 00:02–00:05 的另一角度对照。" width="529" height="940" src="images/6b273652abadd6e59148.jpg"><figcaption>IMG_9819.MOV 00:45｜宽平台、上方机构与下方结构。可与 IMG_9809.MOV 00:02–00:05 的另一角度对照。</figcaption></figure>
+<figure><img loading="lazy" decoding="async" alt="IMG_9819.MOV 02:20｜多层立架和侧面管线。可与 IMG_9814、IMG_9815 的层架视角对照。画面没有清楚显示工位铭牌。" width="529" height="940" src="images/79acf4768963ea9dcaf1.jpg"><figcaption>IMG_9819.MOV 02:20｜多层立架和侧面管线。可与 IMG_9814、IMG_9815 的层架视角对照。画面没有清楚显示工位铭牌。</figcaption></figure>
+</div>
+<p>IMG_9691.MOV 的 00:12、00:45、01:19、01:56 分别适合复看立架总布置、局部机构、末端整体与下料移载的三维投影。现场结构片可帮助认形，课件工位图可帮助认位置，HMI 可帮助认轴和数据。</p>
+<footer>资料范围为目录内 24 段视频和 192 张图片。先查看全目录的照片缩略图与视频抽帧，再精读关键课件和界面截帧。结论基于画面和课件，未转录现场讲解。PLC 步序、互锁明细、量产配方、实际循环节拍，以及部分现场局部的工位归属仍待核对。</footer>
+</main><style>
+html{scroll-padding-top:5px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-wrap:anywhere}
+button,a,select,input,summary{touch-action:manipulation}
+.mobbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:16px}
+.mobbar a,.mobbar button,.mobbar label{display:inline-flex;align-items:center;justify-content:center;background:#24515a;color:#fff;border:1px solid #ffffff45;border-radius:9px;padding:8px 12px;font:500 14px/1.5 system-ui;min-height:44px}
+.mobbar input{accent-color:#4ecfbb;width:18px;height:18px}
+#guideMenu{max-height:82dvh;width:min(92vw,540px);border:0;border-radius:18px;background:#f5f4ee;padding:16px;color:#11353c;overscroll-behavior:contain}
+#guideMenu article{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#guideMenu a{display:flex;justify-content:center;align-items:center;background:white;min-height:48px;border-radius:8px}
+#guideMenu .dismiss{position:static;margin-bottom:10px;min-height:44px;width:100%}
+#studyDir{position:sticky;left:0;background:#10333c;z-index:2;box-shadow:0 0 0 6px white;min-height:42px}
+nav>div{scrollbar-width:none;overscroll-behavior-x:contain}
+nav>div::-webkit-scrollbar{display:none}
+nav a{display:flex;align-items:center;min-height:44px}
+nav a.current{box-shadow:inset 0 -3px #0a857d}
+.graphBox{width:100%;overflow:auto;overscroll-behavior-x:contain}
+.graphBox.enlarge canvas,.graphBox.enlarge svg#zMotion{width:max(680px,100%)!important;max-width:none!important}
+body .zoomRow{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#193e4a;color:#d3e7ec;padding:4px 10px;font-size:13px}
+body .zoomRow button,#atlas .zoomRow button,#ten .zoomRow button{min-height:42px;padding:5px 12px;border:1px solid #74929d;background:#254d5a;color:white;font:600 14px system-ui;border-radius:8px}
+@media(min-width:800px){body .zoomRow{display:none}}
+@media(max-width:799px){.mobbar{display:grid;grid-template-columns:1fr 1fr}.mobbar a:first-child:nth-last-child(odd){grid-column:1/-1}.mobbar a,.mobbar label,.mobbar button{padding:7px 4px}main>nav{display:flex;overflow:auto;white-space:nowrap}main>nav a{flex:none}body>header:has(>h1){padding:24px 16px}
+header{padding:24px 0 22px}header>div,nav>div,main{padding-inline:max(14px,env(safe-area-inset-left))}header h1{font-size:26px}header p{font-size:15px}
+nav>div{gap:16px;height:56px}nav button,nav a{font-size:14px}
+body{font-size:16px;line-height:1.68}h2{font-size:23px;line-height:1.4}h3{font-size:19px;line-height:1.5}
+section{padding:22px 0;scroll-margin-top:58px}section small{font-size:13px;letter-spacing:.4px}
+.pair,.grid3,dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}dd{padding-top:3px}
+#atlas .box,#ten .question{padding:12px}#atlas .map button{min-height:48px;line-height:1.3}#atlas .stat{font-size:15px}
+#atlas button:not(figure button),#ten button,#ten select,#atlas select,#atlas input:not([type=checkbox]),.controls button,.controls select,.tabs button,summary,.jump{min-height:44px}
+#atlas input:not([type=checkbox]),#atlas select,#atlas textarea,#ten select,.controls select,select{font-size:16px}#atlas .entry span{flex-basis:100%}
+#atlas .entry label,#atlas .flex label{display:flex;align-items:center;min-height:44px}
+#atlas .entry{gap:5px;font-size:14px}#atlas .entry label input{margin:0 3px 0 0}
+#atlas .dark,.lesson,#ten .frame{margin-inline:-8px}
+#ten .pad{padding-inline:10px}#ten .row,#atlas .flex,.tabs,.controls{gap:6px}#ten .row button,.controls button,.tabs button{flex:auto;padding-inline:8px}
+#ten .row input,.controls input{flex:1 0 100%;min-width:0;order:8;height:34px;margin:0}
+#ten .phases button{flex:1 1 45%}#units{grid-template-columns:1fr 1fr}#ten #transcript,.read{min-height:0}
+.controls,.tabs,.read{padding:10px}.tabs{padding-bottom:0}.read b{font-size:17px}
+figure button{touch-action:manipulation}dialog:not(#guideMenu){max-width:100vw;max-height:95dvh;overscroll-behavior:contain}dialog:not(#guideMenu) div{width:100vw}dialog:not(#guideMenu) button{min-height:44px}dialog:not(#guideMenu) img{touch-action:pinch-zoom pan-x pan-y}
+.table{overflow:visible} .table table,.table tbody,.table tr,.table td{display:block;width:100%;min-width:0}.table thead{display:none}.table tr{padding:8px;margin:12px 0;background:white;border-radius:10px}.table td{padding:8px;border:0;white-space:normal}.table td:first-child{font-size:17px;color:#076961;font-weight:700}.table td[data-head]::before{display:block;content:attr(data-head);color:#557073;font-size:13px;font-weight:bold}
+footer{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+}
+</style>
+<script>
+(()=>{
+const el=(tag,txt,cls)=>{const x=document.createElement(tag);x.textContent=txt||'';x.className=cls||'';return x};
+const bar=el('div','','mobbar');(document.querySelector('header>div')||document.querySelector('header')).append(bar);
+const addLink=(host,url,title)=>{let a=el('a',title);a.href=url;host.append(a);return a};
+const mainPage=!!document.querySelector('#atlas'),online=location.protocol!=='file:';
+if(mainPage){
+ const nav=document.querySelector('nav>div'),links=[...nav.querySelectorAll('a')],menu=el('dialog'),grid=el('article'),dir=el('button','目录 ▾'),dismiss=el('button','关闭目录','dismiss');
+ dir.id='studyDir';nav.prepend(dir);menu.id='guideMenu';menu.append(dismiss,grid);document.body.append(menu);
+ dir.onclick=()=>menu.showModal();dismiss.onclick=()=>menu.close();
+ for(const a of links)addLink(grid,a.hash,a.textContent).onclick=()=>menu.close();
+ addLink(grid,'#review','回看方法').onclick=()=>menu.close();
+ addLink(grid,'#fieldList','现场考核').onclick=()=>menu.close();
+ const readId='z-study-position';
+ let prior='';try{prior=localStorage.getItem(readId)}catch{}
+ if(links.some(a=>a.hash===prior))addLink(bar,prior,'继续 · '+links.find(a=>a.hash===prior).textContent);
+ addLink(bar,'#ten','十项动画');addLink(bar,'#atlas','认机训练');
+ const sections=links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean).sort((a,b)=>a.offsetTop-b.offsetTop);
+ let active=null;
+ document.addEventListener('scroll',()=>{
+ const now=sections.filter(s=>s.getBoundingClientRect().top<=115).pop();
+ if(!now||now===active)return;active=now;
+ for(const a of links)a.classList.toggle('current',a.hash==='#'+now.id);
+ try{localStorage.setItem(readId,'#'+now.id)}catch{}
+ },{passive:true});
+ for(const graph of document.querySelectorAll('canvas,#zMotion')){
+ const wrap=el('div','','graphBox'),row=el('div','','zoomRow'),btn=el('button','放大动画'),tip=el('span','小屏可放大看细节');
+ graph.before(row,wrap);wrap.append(graph);row.append(tip,btn);
+ btn.onclick=()=>{const zoom=wrap.classList.toggle('enlarge');btn.textContent=zoom?'适应屏幕':'放大动画';tip.textContent=zoom?'左右滑动查看机构':'小屏可放大看细节';wrap.scrollLeft=(wrap.scrollWidth-wrap.clientWidth)/2}
+ }
+}else{
+ addLink(bar,online?'./#atlas':'IMG_9819_叠片机现场机构图解.html#atlas','返回整机学习');
+ for(const table of document.querySelectorAll('table')){
+ const names=[...table.querySelectorAll('th')].map(x=>x.textContent);
+ for(const tr of table.querySelectorAll('tr'))[...tr.querySelectorAll('td')].forEach((td,i)=>{if(i&&names[i])td.dataset.head=names[i]})
+ }
+}
+})();
+</script>
+</body></html>

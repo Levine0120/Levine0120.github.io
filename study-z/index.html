@@ -1,35 +1,1159 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>个人学习室 · Lianghong</title>
-<style>*{box-sizing:border-box}body{margin:0;background:#f5f4ee;display:grid;place-items:center;min-height:100vh;min-height:100dvh;font:16px/1.6 system-ui;color:#163740;padding:16px}main{width:min(100%,425px);background:white;box-shadow:0 14px 52px #17383c12;border-radius:22px;overflow:hidden}header{background:#10333c;padding:28px;color:white}small{color:#ffce70;letter-spacing:2px}h1{font-size:27px;margin:6px 0}form{padding:24px}input,button{border:1px solid #c1d6d6;padding:13px 10px;font:inherit;width:100%;border-radius:9px;margin:8px 0}button{background:#056b65;color:white;font-weight:600;cursor:pointer}p{font-size:14px;color:#456368;margin:8px 0}</style>
-<main><header><small>LIANGHONG　/　STUDY</small><h1>个人学习室</h1>私享资料 · 仅限本人使用</header><form><label>访问码<input type="password" inputmode="numeric" maxlength="4" required autocomplete="current-password" autocapitalize="off" spellcheck="false" placeholder="输入或粘贴访问码"></label><button>打开学习页</button><p role="status">也可以使用专属二维码直接打开。首次加载图片需要一点时间。</p></form></main>
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>切片、Z 叠与热压 · IMG_9819</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#142e36;font:17px/1.75 system-ui,"PingFang SC",sans-serif}main,header>div,nav>div{max-width:1020px;margin:auto;padding:0 5%}header{background:#10333c;color:#fff;padding:38px 0 30px}h1{font-size:clamp(29px,4vw,46px);margin:6px 0;line-height:1.35}header small,section small{font:600 14px monospace;letter-spacing:1px;color:#ffce70}header p{color:#e0eceb;margin:10px 0}nav{background:#fff;position:sticky;top:0;z-index:4;box-shadow:0 1px 4px #0001}nav>div{display:flex;gap:21px;align-items:center;overflow:auto;white-space:nowrap;height:54px}a{color:#006965;text-decoration:none;font-weight:600;font-size:15px}button{font:inherit;cursor:pointer}nav button,dialog button{background:#153f46;color:white;border:0;border-radius:6px;padding:5px 11px;font-size:14px}section{scroll-margin-top:65px;border-top:1px solid #becfcb;padding:30px 0}section small{color:#13706a}h2{font-size:clamp(23px,3vw,31px);margin:4px 0 12px;line-height:1.45}p{margin:10px 0 16px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}figure{margin:0;background:white;overflow:hidden;border-radius:10px}figure button{position:relative;display:block;width:100%;padding:0;border:none;cursor:zoom-in}img{display:block;width:100%}i{font:bold 15px/25px system-ui;text-align:center;width:27px;height:27px;display:inline-block;background:#ffcf5c;color:#142c33;border:1px solid #372909;border-radius:100%;flex-shrink:0}button i,dialog i{position:absolute;transform:translate(-50%,-50%);box-shadow:0 0 0 2px white,0 1px 5px 3px #0006}.off i.pin{display:none}figcaption{padding:13px 14px 15px;font-size:15px}figcaption div{display:flex;gap:8px;margin-top:7px}time{color:#0b6e68;font:bold 15px monospace}aside{background:#e1ebe7;padding:14px 18px;border-left:4px solid #207269;margin:14px 0}details{padding:12px 0;border-bottom:1px solid #c6d6d2}summary{font-weight:650;cursor:pointer}.map{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.map a{background:#e0ece9;border-radius:5px;padding:7px 12px}.fold{width:min(92%,390px);margin:22px auto 15px}.fold div{border:4px solid #087d82;padding:5px 20px;border-bottom:0;border-left:0;border-radius:0 14px 0 0}.fold div:nth-child(even){border-left:4px solid #087d82;border-right:0;border-radius:14px 0 0 0}.fold div:last-child{border-bottom:4px solid #087d82}.fold span{display:block;text-align:center;background:#e7a17c;font-size:14px;font-weight:600}.fold div:nth-child(even) span{background:#abc7e3}dialog{background:#081f25;border:0;padding:0;max-width:98vw;max-height:98vh;overflow:auto}dialog::backdrop{background:#071921dd}dialog button{position:fixed;top:12px;right:14px;z-index:6}dialog div{position:relative;width:min(960px,95vw)}footer{padding:25px 0 55px;font-size:14px;color:#455c61}.wide{max-width:630px;margin:18px auto} @media(max-width:660px){.pair{grid-template-columns:1fr}body{font-size:16px}nav>div{gap:15px}}@media print{nav,dialog{display:none}figure,.pair,aside{break-inside:avoid}body{font-size:12px}.pair{grid-template-columns:1fr 1fr}figure button{max-width:230px;margin:auto}figcaption{font-size:12px}*{print-color-adjust:exact}}
+</style><style>
+.lesson{background:white;border:1px solid #c9d7d6;border-radius:14px;overflow:hidden;margin:22px 0}
+canvas{display:block;width:100%;background:#102f3b}
+.controls,.tabs{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.controls{padding:12px 16px;background:#e9f1f0}
+.controls button,.tabs button,.controls select{border-radius:6px;border:1px solid #abc4c4;background:white;padding:6px 11px;font:inherit;font-size:15px;color:#174448}
+.controls button.play,.tabs button.active{background:#006866;color:white;border-color:#006866}
+.controls input{flex:1;min-width:90px;accent-color:#00706c}
+.tabs{padding:14px 16px 0}.read{padding:14px 18px;min-height:124px}.read p{margin:5px 0}.read b{font-size:19px;color:#005c5d}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.grid3>*{display:block;background:#fff;border-radius:8px;padding:15px;border-top:4px solid #347679;font-size:16px}.grid3 b{display:block;font-size:19px;margin-bottom:5px}
+dl{display:grid;grid-template-columns:145px 1fr;margin:18px 0}dt,dd{margin:0;border-bottom:1px solid #cedad7;padding:12px 4px}dt{font-weight:bold;color:#06625d}h3{margin-bottom:6px}.ref{font-size:14px;color:#486366}.jump{display:inline-block;padding:7px 13px;background:#d6e8e6;border-radius:6px;margin:4px 0}.dot{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:6px}nav>div{gap:16px}section{scroll-margin-top:56px}header p{max-width:760px}.legend{font-size:15px;display:flex;gap:20px;flex-wrap:wrap}
+@media(max-width:650px){.grid3{grid-template-columns:1fr}dl{grid-template-columns:1fr}dt{border:none;padding-bottom:0}dd{padding-top:4px}.controls input{flex-basis:100%;order:6}.controls button,.controls select,.tabs button{font-size:14px;padding:6px 8px}.read{min-height:170px}.legend{gap:10px}}
+</style>
+<header><div><small>IMG_9819.MOV　 /　现场入门课</small><h1>从一卷极片到一叠极芯</h1><p>切片决定每一张的形状，叠片决定每一层的位置，热压让整叠保持形状。跟着一张极片，看看它在每道工序里发生了什么变化。</p></div></header>
+<nav><div><a href="#atlas">整机认机 90%</a><a href="#ten">十项动画</a><a href="#intro">从零开始</a><a href="#ear">极耳动画</a><a href="#blue">蓝胶</a><a href="#machines">工艺与机构</a><a href="#cut">切片</a><a href="#z">Z 叠</a><a href="#heat">热压</a><a href="#quiz">自测</a><a href="#start">实拍索引</a><a href="#roll">辊组</a><a href="#stack">膜卷</a><a href="#transfer">交接</a><a href="#rack">层架</a><a href="#end">末端</a><button id="toggle">隐藏标号</button></div></nav><main>
+<section id="intro"><h2>先弄懂机器要做出什么</h2>
+<p>想象把一条长纸带裁成许多张卡片，再把两种卡片交替摞起来。这里有个特别的要求，相邻两张之间都要有一层很薄的隔膜，堆起来还得保持整齐。做完这些，得到的这叠材料叫<strong>极芯</strong>，后面还要经过装配等工序才能成为电池。</p>
+<div class="grid3"><div style="border-color:#ec9067"><b>正极片 ＋</b>带有活性材料的薄金属箔。片边预留的导电部分叫极耳，后续用它把电流引出来。</div><div style="border-color:#589bd7"><b>负极片 −</b>另一种电极。两种极片各自供料，切好以后才在叠片台交替放入。</div><div style="border-color:#279c86"><b>连续隔膜</b>一条多孔薄膜，隔开两种极片，避免直接接触。电池注液后，离子可以通过膜孔中的电解液移动。</div></div>
+<h3>三种材料，走两条路线</h3>
+<dl><dt>两种极片</dt><dd>正、负极卷料各自放卷 → 成形和裁断 → 分别得到单张极片 → 轮流放到同一叠片台。</dd><dt>一条隔膜</dt><dd>从膜卷连续放出 → 在叠片台来回折返 → 每放一张片就覆盖一次 → 完成整叠后处理膜尾。</dd><dt>汇合后的极芯</dt><dd>保持各层位置 → 整叠移交 → 加热、压合与定型 → 检查厚度和外观。</dd></dl>
+<aside>第一次看，建议每段先点“播放”，再用“下一步”拆开看。动画把很薄的材料画厚、把动作放慢。动画演示通用机械原理，下面的 现场走读部分的 19 幅画面取自 IMG_9819.MOV，工艺课另附资料夹里的培训照片和触屏截帧。</aside>
+</section>
+<section id="atlas">
+<style>
+#atlas{--a:#076961;--b:#143942;overflow-wrap:anywhere}#atlas .box{background:white;padding:16px;border-radius:12px;margin:12px 0}#atlas .flex{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:10px 0}#atlas button:not(figure button),#atlas select,#atlas input,#atlas textarea{font:inherit;font-size:15px;border:1px solid #b6cfca;color:#16444a;background:white;padding:7px 11px;border-radius:7px;max-width:100%}#atlas button.on,#atlas button:hover:not(figure button){background:var(--a);color:white}#atlas h3{margin:20px 0 6px}#atlas .map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#atlas .map button{padding:7px 1px;font-size:14px}#atlas .map .ok{background:#d0f0de}#atlas .map .here{border:2px solid var(--a)}#atlas .map b{text-align:center}#atlas .stat{background:var(--b);padding:14px;color:white;border-radius:10px}#atlas .stat b{color:#ffce74}#atlas progress{display:block;width:100%;height:12px;accent-color:#32c19e}#atlas .note{font-size:14px;color:#46666b}#atlas .dark{background:var(--b);border-radius:10px;overflow:hidden;color:white}#atlas .dark div{padding:10px 16px;background:#0a2932}#atlas svg{display:block;width:100%}#atlas summary{cursor:pointer;font-weight:650;color:var(--a)}#atlas .entry{border-bottom:1px solid #dae3df;padding:8px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}#atlas .entry span{flex:1;min-width:110px}#atlas textarea{width:100%}#atlas label{cursor:pointer}#atlas input[type=checkbox]{accent-color:#076961;width:18px;height:18px;vertical-align:middle}#atlas .focus{scroll-margin-top:66px}#atlas details{margin:14px 0}#atlas .flow{background:#daeae4;padding:12px 16px;border-radius:10px}
+</style>
+<small>整机认机训练　/　目标 ≥ 90%</small>
+<h2>沿着物料走，认出每个工位</h2>
+<div class="flow"><b>切片</b>　正、负极卷各自走带 → 留出极耳 → 裁成单片 → 检测送片<br><b>叠片</b>　两路单片分别纠偏 ＋ 一路连续隔膜 → 三个叠台并行 → 共用下料<br><b>热压段</b>　极芯交接 → 分切贴胶 → 预热 → 热压 → 检测分流</div>
+<p>先分清你看到的对象。<b>工位</b>是完成任务的地方，<b>机构</b>是完成动作的一组零部件。以搬运工位为例，吸板抓住片，升降机构抬起片，横移机构把片送到下一处。现场考核可能分别计数。</p>
+<div class="flex"><a href="#stationStudy">① 工位定位</a>　<a href="#atlasDeck">② 看图口述</a>　<a href="#fieldList">③ 现场核认</a>　<a href="#ten">④ 十项动画</a></div>
+<div class="focus" id="stationStudy"></div>
+<h3>01　先定位三个叠台</h3>
+<figure><button aria-label="放大三个叠台俯视图"><img loading="lazy" decoding="async" data-src="9625" alt="三个叠台的正负极侧"></button><figcaption>IMG_9625 · 按图上从左到右找叠台 1、2、3。上方负极，下方正极。站在设备另一侧时，先按物料极性和台号重新定向。</figcaption></figure>
+<p>课件 IMG_9626 列出 8 个重复工位和 1 个共用下料工位。按位置逐项练习，3 × 8 ＋ 1 ＝ 25，至少要认出 23 个。按功能去重则有 9 类，需要全部认识才能达到 90%。</p>
+<div class="stat" id="posCount"></div>
+<div class="box"><div class="map" id="stMap"></div><p class="note">按课件顺序排列，非物理布局。点某一格看动作卡；能指对这台的位置并说清动作后，再单独勾选。绿色 ✓ 表示已自评。</p><div id="stDetail"></div></div>
+<details><summary>展开核对工位清单、单台结构与防护门</summary><div id="stSources"></div><p>正视图用于辨认防护边界、门锁与急停位置。仅凭照片不能确定联锁范围、复位条件和停机逻辑。</p></details>
+<h3>看一轮叠片，谁在什么时候接手？</h3>
+<div class="dark"><svg viewBox="0 0 640 268" id="zMotion" aria-label="负极片和正极片在隔膜两侧交替放置的动作示意"></svg><div id="zWords"></div></div>
+<div class="flex" id="zButtons"></div>
+<p class="note">侧面原理动画。为方便观察把层间距放大，以负极先入为例。压爪实际交替时序、起始极性、留尾方式和叠台高度补偿按机型与配方核实。<a href="#z">继续看 Z 叠动画</a></p>
+<div class="focus" id="atlasDeck"></div>
+<h3>02　36 张机构与工艺口述卡</h3>
+<p>先看图，指着对应位置说出名称、物料从哪里来、机构怎样动、最后交给谁。课件中有些图自带标注，可用来练习找位置。教材中的工位表和流程图只提供功能线索。</p>
+<div class="flex" id="deckTabs"></div><div id="deckBody" class="box"></div>
+<details><summary>热压段怎么分清并行、前后和工位编号？</summary><div id="heatSources"></div><p>把正视图和俯视图对着看。T60 在正极侧，T100、T140 在负极侧。三组预热与两组热压各自并列。旧图把磁悬浮下料标成 T040，现场界面按 T50 找。界面还有极耳焊接、高压冲击入口，实际配置和启用情况待核，未把它们当作每件必经步骤。</p><a href="notes.html">查看本地热压界面与工位对照笔记</a></details>
+<div class="focus" id="fieldList"></div><h3>03　按现场机构清单计算认识率</h3>
+<p>将考核表按原口径录入，一行一项。重复的机构若分开计数，请加台号或层号。例「叠台 2 · 正极搬运升降机构」。按现场清单核对完整性后才能作为整机自评依据。</p>
+<div class="stat" id="totalCount" aria-live="polite"></div>
+<div class="box"><details open id="addField"><summary>录入或追加机构</summary><textarea id="fieldInput" rows="4" placeholder="粘贴名称，每行一项。完全相同的名称只保留一条。"></textarea><div class="flex"><button class="on" id="insertField">加入清单</button><span id="insertInfo"></span></div></details>
+<label><input type="checkbox" id="completeList"> 已核对考核范围，清单完整</label>
+<p class="note">对每一项分别确认四件事。① 指出实物并报名称　② 说出作用　③ 按顺序讲动作　④ 说清与前后机构的交接或反馈。四项全勾才计入已认识。此处为自评记录。</p>
+<div class="flex"><input type="search" id="fieldQuery" placeholder="查名称或台号"><label><input id="todoOnly" type="checkbox"> 仅未掌握</label><button id="exportField">导出 CSV</button></div>
+<div id="fieldRows"></div><p class="note" id="memNote">记录保存在本浏览器中，换浏览器或移动网页可能无法读取。可导出留存。</p></div>
+</section>
+<script>(()=>{const dimensions={"images/5fa988c5728e17a85172.jpg": [1500, 1125], "images/49d2faf784a80ebf1832.jpg": [1650, 1238], "images/9f7e844d16f75ada84f1.jpg": [1650, 1238], "images/53c803effa70b9b910c8.jpg": [1650, 1238], "images/f211d2ec99b4000bdd52.jpg": [1500, 1125], "images/1f0d41462bf7889d0ab9.jpg": [1500, 1125], "images/acc320a210d8e5ebfa91.jpg": [1650, 1238], "images/1d8dc38b09280dfe74a7.jpg": [1500, 1125], "images/5f876fddf3498fc8f42a.jpg": [1800, 1350], "images/d1bca752e20e1e124b2a.jpg": [1800, 1350], "images/1095c2e258406e7035ff.jpg": [1800, 1350], "images/7ba557c2d76eeb0eb7e3.jpg": [1013, 760], "images/9f62fb0a2f94143246cd.jpg": [867, 650], "images/9dec70fdb8a6da3c855b.jpg": [1013, 760], "images/1b701dadef03549c4157.jpg": [1800, 1350], "images/bca3d749eae982129018.jpg": [1800, 1350], "images/9d800da090fdf6cd64d6.jpg": [1800, 1350], "images/52a48bcc097962e9f515.jpg": [1800, 1350], "images/006a90fd840870f23e44.jpg": [1800, 1350], "images/c08008cdaf195eeb3d72.jpg": [1800, 1350], "images/142320b60e0f111e6eb8.jpg": [1800, 1350], "images/6b93e5d4befdeab89094.jpg": [1800, 1350], "images/217a4c0dc907be155dbb.jpg": [1800, 1350], "images/0c0d1994274c3eee92cc.jpg": [1650, 1238], "images/82aec9f11f87a3d00210.jpg": [1180, 686], "images/dd952b4cd4e9c43462c2.jpg": [1240, 586], "images/a3a830080479a04ad25c.jpg": [530, 303], "images/110397f97b94451a5380.jpg": [1115, 565], "images/81bc0f6d0aea95390bd6.jpg": [1160, 375], "images/6c8492b60b1030bfb81e.jpg": [1199, 338], "images/fd7b3d881bda77f5a4fa.jpg": [1005, 269], "images/3ab3ae93e7958f9f8e52.jpg": [1195, 450], "images/d543261863e6fcc634fe.jpg": [960, 1706], "images/c32f5f603dc6f60ecd7d.jpg": [960, 1706], "images/47f80d90b932f24f7e64.jpg": [960, 1706], "images/b1ed87310b381bee8957.jpg": [960, 1706], "images/10db1cda6306da36b97e.jpg": [960, 1706], "images/a304e77cdf01e8a073da.jpg": [960, 1706], "images/535fe7512f0d0b431974.jpg": [960, 1706], "images/1af7df68eaa9c8c4f0f3.jpg": [960, 1706], "images/9e8c788ef17d0b96e295.jpg": [960, 1706], "images/c76b44efb911d9ebe2ff.jpg": [960, 1706], "images/9fe5d6f38d801dbb1cc2.jpg": [960, 1706], "images/33d41509533ddd263eaf.jpg": [960, 1706], "images/0c0d34764344af381865.jpg": [960, 1706], "images/d1b9df922f23f1a2f002.jpg": [960, 1706], "images/0d7941f42bf3702fda8b.jpg": [960, 1706], "images/8cacb312222b45ba18de.jpg": [960, 1706], "images/dddcd91d250bab4370e0.jpg": [960, 1706], "images/c71c724a2fd7b5623ce4.jpg": [960, 1706], "images/0ac538fcab705b4852ff.jpg": [905, 750]};
+ function setPhoto(el,url){[el.width,el.height]=dimensions[url];el.src=url}
+ const cards=[["隔膜放卷", "9629", "找膜卷中心轴和连续绕过的导辊，沿膜路追到横移端。", "卷轴随用膜量释放隔膜，导辊改变走向。", "为折返连续供膜。膜松紧有变化时，区分放出的长度与横移端取走的长度。", "stack"], ["隔膜热切", "9626", "沿隔膜找到叠台附近的留尾位置，确认切的是膜。", "末层完成后留出膜尾，热切使已叠部分和连续膜分开。", "结束本次供膜，让极芯能被取走。区别于上游极片横切和下游极芯分切。", "z"], ["负极搬运", "9625", "俯视图上侧找负极皮带、取片吸板和纠偏台。", "从皮带取负极片送纠偏台，再把校正后的合格片送叠台，异常片送排废盘。", "让单张负极到正确去向。观察取片时是否随吸板抬起、放片时是否脱离。", "transfer"], ["负极纠偏", "9629", "顺负极取片路径找第一次放下单片的平台。", "承接负极片，校正相对基准的位置，再由搬运机构取走。", "减少负极落片偏差。比较校正后与最终落片的位置，判断偏移在哪次交接出现。", "z"], ["隔膜横移", "9629", "看膜从最后一段导向处到叠台的折返点。", "引膜端与叠台相对往返，使连续隔膜从一边跨到另一边。", "把相邻正负极隔开。横移改变折返位置，放卷补充所需长度。", "z"], ["正极搬运", "9625", "俯视图下侧找正极皮带、吸板和排废去向。", "正极片由皮带到纠偏台，再由纠偏台到叠台或废料盘。", "确保正极按次序加入堆叠。能说出两次取放各自的起终点。", "transfer"], ["正极纠偏", "9629", "从正极侧追到吸板两次取放之间的承片台。", "确认单片位置并校正偏差，等待再次取片。", "控制正极入叠位置。与上游纠偏比较，这里校正单片，上游校正连续料带。", "z"], ["叠片台", "9629", "找两侧极片与隔膜汇合的承托面、边缘压爪。", "承接一片、压持已有层、隔膜换边、接另一极性，循环累计层数。", "形成层序和边缘对齐符合要求的极芯。吸板负责转移，压爪在交接时保持已有层。", "z"], ["共用极芯下料", "9626", "从三台叠片完成位置向后找共同交接端。", "取走叠好的极芯，传递并旋转，交给热压段磁悬浮分切接口。", "把三路成品接到后段。看承接端是否接住、原夹持端是否释放，具体调度待核。", "transfer"], ["AGV 上下料接口", "9605", "看极卷进入放卷轴之前的物料交接处。", "运送卷料和移走卸下的物料，具体对接结构待核。", "区分整卷物流与卷轴连续送料。", "ten"], ["放卷轴与卷径测量", "9606", "卷心找轴，卷外找朝向外圆的测距头。", "卷轴转动放料，固定探头测表面距离。", "同样带速下，卷径减半需约两倍转速。", "ten"], ["接带与色标定位", "9611", "找新卷定位标记、接带位置和下游蓝胶检测点。", "识别位置，夹住两端并接合，接头随带前进。", "衔接新旧卷。区分卷头定位、接缝胶带和不良标识。", "blue"], ["匀速段张力摆辊", "9607", "沿放卷侧连续料路找摆臂、活动辊。", "气缸施力，摆臂改变绕带长度，编码器反馈角度。", "缓冲供需差。摆角反映位置，不能直接当作张力值。", "ten"], ["变速段缓存", "9609", "找靠近间歇送料一侧的活动辊及比例阀。", "进带多时路径变长，取带多时路径缩短。", "使连续放卷能配合间歇送料。注意缓存恢复中位的过程。", "ten"], ["走带纠偏", "9606", "找带边探头、横向移动的平台。", "测边并反馈偏差，电机带动机构横向调整。", "让料带基准边稳定。区别沿长度方向的牵引。", "ten"], ["加强筋压花", "9607", "找裸箔通过的压花辊和施压气缸。", "辊面接触薄箔，滚压出局部纹路。", "提高局部抗弯能力。看压纹连续性及箔面损伤。", "ear"], ["双面除尘与反面检查", "9611", "找 A、B 面除尘气缸与反面相机光源。", "除尘部件靠近工作位，相机采集表面图像。", "清除与检出是两个动作，识别物料正反面。", "machines"], ["模切纠偏与极耳模具", "9612", "沿裸箔边找模具、纠偏传感器和伺服原点光电。", "料带对位，模具切掉两侧余料，留下极耳。", "形成极耳轮廓。比较肩宽，观察根部与切边。", "ear"], ["主驱压辊与切刀", "9618", "找连续带变成独立单片的位置。", "主驱定长送进，切刀横切，皮带接走单片。", "决定片长。区分实际送进不足与切口缺陷。", "cut"], ["CCD 多视野检测", "9618", "沿送片方向认红、黄、绿三处视野。", "分别看料丝与长度、宽度与肩宽及极耳、异物。", "把检测结果对应到正确片号，避免追错片。", "ten"], ["步距皮带与取料位", "9618", "沿皮带追到三个不同取片点。", "极片随皮带逐步前进，按位置交给对应叠台。", "课件举例为第 13、23、33 片，实际以当前配置为准。", "transfer"], ["堵料检测与吸板真空", "9613", "找皮带检测点、取片真空表。", "检测输送状态，建立吸附后抬升移片，到位释放。", "区分片没到、吸不住、放不开。", "ten"], ["T10 磁悬浮接驳", "9702", "沿载具路径找两端升降轴、定位传感器和读头。", "载具移动，接驳端升降对接，定位后交接。", "将极芯送至作业位。分别辨认载具位置和有无极芯。", "transfer"], ["T10 两端开夹", "9703", "找载具上正负极侧压爪及开夹前后检测。", "外部开夹机构使压爪释放或恢复夹持。", "搬送中保持极芯，交接时让位。下料侧另见 IMG_9709。", "transfer"], ["T20 极芯分切", "9704", "找盖板升降、盖板真空、切刀横移与除尘。", "保持工件位置，分切并列极芯，切口附近除尘。", "得到独立极芯。不要与单片切刀混淆。", "heat"], ["T30 贴胶打码", "9698", "找分切之后、预热之前的作业头。", "前后贴胶头横移、升降，在极芯上贴胶并配合标识工序。", "固定与追溯。区别于接带处的蓝胶。", "blue"], ["T50 下料移载", "9713", "找磁悬浮侧夹爪、升降及横移轴。", "夹取、抬离、横移、交给下游承接端。", "把极芯从载具转出。旧图标 T040，按现场界面核号。", "transfer"], ["四层缓存架", "9713", "同图找各层压紧、推出气缸及有料检测。", "按层接收、暂时保持、再推出交接。", "协调上下游节拍。层架外形相似时，寻找有无加热部件。", "rack"], ["T60 正极侧搬运", "9697", "俯视图下侧横向通道，找分层取放端。", "夹持极芯并沿正极侧工位间移载。", "此处已是整块极芯，正极侧指设备方位。", "transfer"], ["T70／80／90 电磁预热", "9716", "找三组并列立架、分层压紧和导磁体升降部件。", "对应层压紧，导磁体到工作位置，预热并观察热像。", "为热压准备温度条件。三组是并行资源，不能读成连续加热三遍。", "rack"], ["T100／140 负极侧搬运", "9697", "俯视图上侧，区分后搬运和前搬运两段。", "夹取并沿各自覆盖范围移送极芯。", "衔接不同工位，具体去向随调度核对。", "transfer"], ["T110／120 热压", "9718", "找两组压机、主从轴测力点及各层压板。", "压板接触、施压、保压、卸压后交出。", "在既定热和力条件下定形。区分载荷反馈、压板动作和温度。", "heat"], ["热压隔离带绷紧", "9718", "找铁氟龙绷紧气缸与槽型光电。", "气缸绷紧隔离材料，光电反馈对应位置。", "维持接触面平整。位置反馈与主轴压力分开看。", "heat"], ["T150 测厚", "9724", "找分层压紧气缸和对应的测厚传感器。", "保持测量条件，读取各层厚度。", "看层号、是否有料及测量结果。比例阀设定值与厚度单位不同。", "heat"], ["T150 称重与外观", "9724", "同站找称重传感器、侧面和外观相机。", "承载后称量，另行采图检查外观。", "将重量与图像结果对应同一极芯；与前段单片检测区分。", "heat"], ["T160 分流下料", "9729", "找末端横梁、下料夹爪和缓存检测点。", "夹取极芯，横移到指定去向，放下并退出。", "区分合格与不合格去向，确认最终落点。", "end"]],pictures={"9605": "images/5fa988c5728e17a85172.jpg", "9606": "images/49d2faf784a80ebf1832.jpg", "9607": "images/9f7e844d16f75ada84f1.jpg", "9609": "images/53c803effa70b9b910c8.jpg", "9611": "images/f211d2ec99b4000bdd52.jpg", "9612": "images/1f0d41462bf7889d0ab9.jpg", "9613": "images/acc320a210d8e5ebfa91.jpg", "9618": "images/1d8dc38b09280dfe74a7.jpg", "9625": "images/5f876fddf3498fc8f42a.jpg", "9626": "images/d1bca752e20e1e124b2a.jpg", "9629": "images/1095c2e258406e7035ff.jpg", "9631": "images/7ba557c2d76eeb0eb7e3.jpg", "9697": "images/9f62fb0a2f94143246cd.jpg", "9698": "images/9dec70fdb8a6da3c855b.jpg", "9700": "images/1b701dadef03549c4157.jpg", "9702": "images/bca3d749eae982129018.jpg", "9703": "images/9d800da090fdf6cd64d6.jpg", "9704": "images/52a48bcc097962e9f515.jpg", "9713": "images/006a90fd840870f23e44.jpg", "9716": "images/c08008cdaf195eeb3d72.jpg", "9718": "images/142320b60e0f111e6eb8.jpg", "9724": "images/6b93e5d4befdeab89094.jpg", "9729": "images/217a4c0dc907be155dbb.jpg"};
+const $=s=>document.querySelector('#atlas '+s), key='zMap-v1';
+let data={pos:{},rows:[],complete:false},selected=0;
+try{data=JSON.parse(localStorage.getItem(key))||data}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(data))}catch{$('#memNote').textContent='浏览器未允许保存，请导出本次记录。'}}
+function btn(node,text,fn,cls=''){const b=document.createElement('button');b.textContent=text;b.onclick=fn;b.className=cls;node.append(b);return b}
+function fig(num,text){return '<figure><button aria-label="放大资料"><img loading="lazy" decoding="async" src="'+pictures[num]+'" alt="'+text+'"></button><figcaption>IMG_'+num+' · '+text+'</figcaption></figure>'}
+setPhoto($('[data-src]'),pictures[9625]);
+$('#stSources').innerHTML=fig(9626,'工位功能表')+fig(9629,'单台俯视图，局部字样较模糊')+fig(9631,'急停与门锁位置图');
+$('#heatSources').innerHTML=fig(9698,'热压段正视图')+fig(9697,'两侧搬运俯视图')+fig(9700,'工艺分支与极芯形态变化');
+function info(i){const [n,p,a,b,c,l]=cards[i];return '<dl><dt>辨认位置</dt><dd>'+a+'</dd><dt>运行动作</dt><dd>'+b+'</dd><dt>功能与观察</dt><dd>'+c+'</dd></dl><a href="#'+l+'">回看相关图解 →</a>'}
+function meter(el,a,n,tag){let need=Math.ceil(n*9/10);el.innerHTML=tag+'　<b>'+a+' / '+n+(n?'　'+(100*a/n).toFixed(1)+'%':'')+'</b><progress max="'+(n||1)+'" value="'+a+'"></progress>'+(n?'90% 需 '+need+' 项 · '+(a>=need?'已达到本清单目标':'还差 '+(need-a)+' 项'):'尚无清单，无法计算整机认识率')}
+function pos(){
+ const host=$('#stMap');host.innerHTML='<b>叠台 1</b><b>叠台 2</b><b>叠台 3</b>';
+ for(let i=0;i<25;i++){
+ const b=btn(host,(data.pos[i]?'✓ ':'')+cards[Math.floor(i/3)][0],()=>{selected=i;pos()},(data.pos[i]?'ok ':'')+(selected===i?'here':''));
+ if(i===24)b.style.gridColumn='1 / -1';
+ }
+ const k=Math.floor(selected/3);
+ $('#stDetail').innerHTML='<b>'+(selected===24?'三台共用':'叠台 '+(1+selected%3))+' · '+cards[k][0]+'</b>'+info(k)+'<p><label><input type="checkbox" '+(data.pos[selected]?'checked':'')+'> 我能在对应位置指出并讲清这项工位</label></p>';
+ $('#stDetail input').onchange=e=>{data.pos[selected]=e.target.checked;save();pos()};
+ meter($('#posCount'),Object.values(data.pos).filter(Boolean).length,25,'叠片工位自评');
+}
+pos();
+let group=1,index=0;
+const groups=[['切片',9,22],['叠片',0,9],['热压段',22,36]];
+$('#deckBody').innerHTML='<select aria-label="选择口述卡"></select><div class="flex" id="deckNav"></div><figure><button aria-label="放大课件"><img></button><figcaption></figcaption></figure><div id="reveal"></div>';
+function deck(random=false){
+ const [name,start,end]=groups[group],s=$('#deckBody select'),c=cards[index];
+ $('#deckTabs').replaceChildren();
+ groups.forEach(([n,a,b],j)=>btn($('#deckTabs'),n+' · '+(b-a),()=>{group=j;index=a;deck()},group===j?'on':''));
+ s.replaceChildren();s.hidden=random;
+ for(let i=start;i<end;i++)s.add(new Option((i-start+1)+'　'+cards[i][0],i,false,i===index));
+ s.onchange=()=>{index=+s.value;deck()};
+ const nav=$('#deckNav');nav.replaceChildren();
+ btn(nav,'上一张',()=>{index=index===start?end-1:index-1;deck()});
+ btn(nav,'下一张',()=>{index=index+1===end?start:index+1;deck()});
+ btn(nav,'本段随机认图',()=>{index=start+(index-start+1+Math.floor(Math.random()*(end-start-1)))%(end-start);deck(true)});
+ btn(nav,'看讲解',()=>{s.hidden=false;$('#reveal').hidden=false;$('#deckBody figcaption').textContent='IMG_'+c[1]+' · '+c[0]},'on');
+ setPhoto($('#deckBody img'),pictures[c[1]]);$('#deckBody img').alt=name+'培训课件';
+ $('#deckBody figcaption').textContent='IMG_'+c[1]+' · '+(random?'找出图中机构并讲解。提示：'+c[2]:c[0]);
+ $('#reveal').hidden=random;$('#reveal').innerHTML=info(index)
+}
+deck();
+const motion=['负极吸板把单片送到隔膜上方，再下降放片。','吸板退出，边缘压爪保持已有层。','隔膜向左跨过负极，覆盖后才接下一片。','正极吸板从另一侧送片，放在隔膜上。','吸板退出，另一侧压持新放的一层。','隔膜向右折回，把正极和下一张负极隔开。'];
+let t=0,run=false,last=0,frame;
+const play=btn($('#zButtons'),'播放一轮',()=>{run=!run;if(t>=6)t=0;last=performance.now();cancelAnimationFrame(frame);draw();if(run)frame=requestAnimationFrame(tick)},'on');
+motion.forEach((m,i)=>btn($('#zButtons'),['负极入','压持','折膜','正极入','再压持','折回'][i],()=>{run=false;t=i+1;draw()}));
+function tick(now){if(!run)return;t=Math.min(6,t+Math.max(0,now-last)/2400);last=now;if(t===6)run=false;draw();if(run)frame=requestAnimationFrame(tick)}
+function draw(){
+ const f=(v)=>Math.min(1,Math.max(0,v)),stage=Math.max(0,Math.ceil(t)-1),x=482-324*f(t-2)+324*f(t-5);
+ let html='';
+ const box=(x,y,w,h,c)=>html+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="3" fill="'+c+'"/>';
+ const txt=(x,y,s,c='white')=>html+='<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+c+'" font-size="17">'+s+'</text>';
+ box(146,215,348,16,'#89aeb6');txt(320,255,'叠片台');txt(78,28,'负极吸板','#76d7ff');txt(557,28,'正极吸板','#ffaf7b');
+ function sheet(a,side,h,c){const p=t-a;if(p<0)return;let u=side*(1-f(p*1.6)),v=h-84*(1-f((p-.62)/.38)),exit=f((p-1)*2);
+ box(186+u,v,268,12,c);
+ if(exit<1){box(216+u,v-13-exit*88,208,12,'#b9cfd4');box(306+u,v-49-exit*88,28,36,'#b9cfd4')}
+ }
+ sheet(0,-210,192,'#76d7ff');sheet(3,210,170,'#ffaf7b');
+ const path='M158 210 H482'+(t>2?' Q500 198 482 188 H'+(t<5?x:158):'')+(t>5?' Q140 176 158 166 H'+x:'');
+ html+='<path d="'+path+'" stroke="#72e4bd" stroke-width="5" fill="none"/>';
+ if(t>1.6&&t<=2||t>4.6&&t<=5||t>=6){const left=t>4.6&&t<=5;box(left?106:435,left?154: t>=6?151:176,99,14,'#ffcb64');txt(left?80:558,144,'压爪','#ffcb64')}
+ if(t>2&&t<=3||t>5){box(x-13,64,26,26,'#72e4bd');html+='<path d="M'+x+' 90 V'+(t>5?166:188)+'" stroke="#72e4bd" stroke-width="4"/>';txt(x,50,'引膜端','#72e4bd')}
+ $('#zMotion').innerHTML=html;$('#zWords').textContent=(stage+1)+' / 6　'+motion[stage];play.textContent=run?'暂停':t===0||t===6?'播放一轮':'继续';
+ Array.from($('#zButtons').children).slice(1).forEach((b,i)=>b.className=i===stage?'on':'')
+}
+draw();
+const skills=['定位','功能','动作','交接'];
+function count(){
+ const n=data.rows.length,a=data.rows.filter(r=>r.bits===15).length;
+ $('#completeList').checked=data.complete;
+ if(data.complete&&n||!n)meter($('#totalCount'),a,n,'现场机构自评');
+ else $('#totalCount').textContent='暂存 '+n+' 项 · 已认识 '+a+' 项。范围尚未核全，暂不计算整机比例。';
+ $('#exportField').disabled=!n;
+}
+function field(){
+ const host=$('#fieldRows');host.replaceChildren();count();
+ data.rows.forEach((r,i)=>{
+ if(!r.name.includes($('#fieldQuery').value.trim())||$('#todoOnly').checked&&r.bits===15)return;
+ const row=document.createElement('div');row.className='entry';const name=document.createElement('span');name.textContent=(i+1)+'　'+r.name;row.append(name);
+ skills.forEach((s,j)=>{const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.checked=!!(r.bits&1<<j);
+ c.onchange=()=>{r.bits^=1<<j;save();count();if($('#todoOnly').checked&&r.bits===15)row.remove()};l.append(c,s);row.append(l)});
+ btn(row,'移除',()=>{if(confirm('从清单移除「'+r.name+'」并清除该项记录？')){data.rows.splice(i,1);data.complete=false;save();field()}});
+ host.append(row)
+ })
+}
+$('#insertField').onclick=()=>{let n=0;for(const name of $('#fieldInput').value.split(/\r?\n/).map(s=>s.trim()))if(name&&!data.rows.some(r=>r.name===name)){data.rows.push({name,bits:0});n++}
+ if(n){data.complete=false;$('#fieldInput').value='';$('#fieldQuery').value='';save();field()}$('#insertInfo').textContent='新增 '+n+' 项'};
+$('#completeList').onchange=e=>{data.complete=!!data.rows.length&&e.target.checked;count();save()};
+$('#fieldQuery').oninput=$('#todoOnly').onchange=field;
+$('#exportField').onclick=()=>{
+ const rows=[['机构',...skills,'已认识','范围已核对'],...data.rows.map(r=>[r.name,...[0,1,2,3].map(j=>r.bits&1<<j?'是':'否'),r.bits===15?'是':'否',data.complete?'是':'否'])];
+ const csv=rows.map(row=>row.map(v=>'"'+v.replace(/^[=+@-]/,"'$&").replace(/"/g,'""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='现场机构认识记录.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+};
+field();
+})();</script><section id="ten">
+<small>切片工艺　/　十项机构动画</small>
+<h2>从整卷料带到吸板取片</h2>
+<p>先跟着橙色材料走一遍，再切换对照条件，看看哪一步开始出现差别。每项有四个动作和两道题，点名称可以随时换课。</p>
+<style>
+#ten{--sea:#076c68;--paper:#fff}#ten button,#ten select{font:inherit;font-size:15px;border:1px solid #b9cdca;color:#153a41;background:white;padding:7px 12px;border-radius:7px;cursor:pointer}#ten button[aria-pressed=true],#ten button.primary{background:var(--sea);color:white;border-color:var(--sea)}#ten button:disabled{cursor:default;opacity:.65}
+#units{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}#units button{padding:10px 4px}
+#ten .row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0}
+#ten .frame{background:white;border:1px solid #c0d0ce;border-radius:14px;overflow:hidden;margin:16px 0}
+#ten .pad{padding:0 18px}#ten .pad h3{margin:15px 0 0}#ten .pad p{margin:5px 0 14px}
+#ten input{flex:1;min-width:110px;accent-color:#067872}#ten .phases button{flex:1;font-size:14px;padding:7px 4px}
+#ten canvas{background:#102f3b;width:100%;display:block}#ten .question{background:#fff;padding:16px 20px;margin:10px 0;border-radius:10px}
+#ten .question button{text-align:left;display:block;width:100%;margin-top:7px}#ten .question .good{color:#175b40;background:#e0f4e6;border-color:#6fac8d;opacity:1}#ten .question .wrong{color:#8c3219;background:#ffeddf;opacity:1}
+#ten .row.between{justify-content:space-between}#ten .reason{font-size:16px;color:#2e5559}#ten #compare{background:#fff3da;padding:10px 16px;border-radius:6px}
+#ten .meter{height:8px;background:#dfe4de;border-radius:8px;overflow:hidden}#ten .meter div{height:100%;background:#00887c}#ten .small{font-size:14px;color:#476367}
+#ten #unitView{scroll-margin-top:64px}#ten #transcript{min-height:83px}#ten #reviewList{display:flex;gap:6px;flex-wrap:wrap}
+@media(max-width:680px){#units{grid-template-columns:repeat(2,1fr)}#ten .pad{padding:0 10px}#ten input{flex-basis:100%;order:6}#ten button,#ten select{padding:6px 8px;font-size:14px}#ten .phases button{flex:1 1 42%}#ten #transcript{min-height:125px}}
+</style>
+<div id="units"></div>
+<div id="unitView" class="frame">
+<div class="pad"><h3 id="unitTitle"></h3><p id="unitGoal"></p>
+<div class="row"><button id="normal"></button><button id="alternate"></button></div></div>
+<canvas width="1600" height="840" aria-label="工艺动作演示"></canvas>
+<div class="pad">
+<div class="row"><button class="primary" id="run">播放</button><button id="backStep">上一步</button><button id="forwardStep">下一步</button><button id="rewind">重看</button><input id="clockRange" aria-label="本课时间轴" type="range" min="0" max="4" value="0" step=".001"><select id="speed" aria-label="速度"><option value=".5">半速</option><option selected value="1">正常</option><option value="1.5">快速</option></select></div>
+<div class="row phases"></div><div id="transcript"></div>
+<p id="compare"></p><div class="row between"><button id="lastUnit">上一课</button><button id="sequence">连续播放十课</button><button id="nextUnit">下一课</button></div></div>
+</div>
+<h3>把动作对应到实物</h3><dl id="mechanism"></dl>
+<details id="unitImage"><summary></summary><figure><button aria-label="放大本课资料"><img loading="lazy" decoding="async" alt="课件机构示意图"></button><figcaption></figcaption></figure></details>
+<div class="row between"><h3>看懂了吗？</h3><span id="result"></span></div>
+<div class="meter"><div></div></div><div id="questions"></div><div id="reviewList"></div>
+<div class="row between"><button id="continueUnit" class="primary">下一课</button><button id="resetScore">重新练习</button></div>
+<p class="small">练习按本轮首次作答计分，18 / 20 是理论复习目标。分数只反映本页题目掌握情况。此设备的浏览器允许时会保存答题进度。动画采用简化机构、放大位移和示例值，连续播放按学习顺序切换。实际机台的张力、纠偏和检测会与送料同时进行。</p>
+<details><summary>资料依据与示意范围</summary><p>机构名称按文件夹内的培训资料整理。动作以通用原理演示，未核实的轴方向、传感器触发阈值、配方和 PLC 联锁要由现场文件确认。示意颜色只服务于读图。</p><p class="ref">补充原理资料　<a href="https://patents.google.com/patent/CN220880187U/zh">极耳压花辊</a> · <a href="https://patents.google.com/patent/CN111322945B/zh">极片光学检测</a> · <a href="https://patents.google.com/patent/CN115763994B/zh">真空取片</a> · <a href="https://patents.google.com/patent/CN222820962U/zh">换卷接带</a></p></details>
+</section>
+<script>(()=>{const images={"9608": "images/0c0d1994274c3eee92cc.jpg", "9606": "images/49d2faf784a80ebf1832.jpg", "9611": "images/f211d2ec99b4000bdd52.jpg", "9609": "images/53c803effa70b9b910c8.jpg", "9607": "images/9f7e844d16f75ada84f1.jpg", "9612": "images/1f0d41462bf7889d0ab9.jpg", "9618": "images/1d8dc38b09280dfe74a7.jpg", "9613": "images/acc320a210d8e5ebfa91.jpg"};
+const units=[
+{
+ name:'放卷',goal:'下游每秒要用一定长度的极带，卷轴怎样跟上？看卷轴上的白线和带材上的移动刻度。',
+ modes:['匀速送带','下游加速'],
+ steps:['带头引出|看侧面。金属带从卷料外圆的切线方向引出，绕到导辊上。','压辊合拢|上辊靠向下辊，带材夹在中间。两根辊反向转动，接触带材的表面都朝右走。','主驱牵引|驱动辊靠摩擦送带，放卷轴配合释放材料。数一数白色刻度经过出口的快慢。','稳定供料|放卷速度与牵引需要匹配。若释放长度比下游需要的多，多出的部分要由缓存吸收。'],
+ compare:'切换“下游加速”，本例卷径固定。牵引加快时卷轴同步加快。下一课再看卷径变小时的情况。',
+ parts:'放卷轴托住极卷，驱动电机控制转动。主驱辊提供牵引，气缸把压辊靠向带材。导辊改变路径。',sense:'分别看卷轴在不在转、带材有没有实际前进。即使辊在转，打滑时送料长度也可能不足。',source:'9608',caption:'主驱压辊气缸与电气比例阀。上下卷轴见 IMG_9606。',
+ quiz:['哪个部件直接夹住带材往前送？|颜色传感器|主驱辊和压辊|卷径传感器|1|接触面摩擦带动料带，传感器提供信息。','主驱辊转了一圈，带材走得比预期短，先比较什么？|实际带长与辊面行程|新卷蓝胶颜色|极耳数量|0|两者不一致时，打滑是待查原因之一。']
+},
+{
+ name:'卷径检测',goal:'从侧面看卷料由大变小。测距头固定不动，它怎样知道整卷的直径？',
+ modes:['自动匹配转速','保持原转速'],
+ steps:['找基准|示例里，测距头到轴心固定为 350 mm。光束沿半径指向卷心，先测到外表面。','计算卷径|轴心距离减去表面距离得到半径，再乘 2 得直径。表面离探头越远，卷越小。','匹配转速|一圈放出约 π × 直径的带材。直径变小，要保持相同线速度，每分钟必须多转几圈。','比较带速|看卷径减半后的结果。匹配转速时每分钟转数翻倍，保持原转速时供带速度减半。'],
+ compare:'例题用直径 400 mm、200 mm，初始转速 30 转/分。比较两种模式最后的米/分。卷径变化已加速，数字用于理解比例。',
+ parts:'上下放卷光电测距传感器测表面距离，控制系统结合安装几何和节拍计算卷径与需要的放卷速度。',sense:'分别看测距值、换算后的卷径和卷轴转速。课件还写有卷径过小报警停机。',source:'9606',caption:'右上方是卷径传感器说明，右下方是色标定位。两个传感器看的是不同信息。',
+ quiz:['沿半径测量，探头离轴心 350 mm，离卷面 250 mm。卷径是多少？|100 mm|250 mm|200 mm|2|半径为 350 − 250 = 100 mm，直径为 200 mm。','带速相同，直径减半时转速如何变化？|减半|翻倍|相同|1|单圈放出的带长减半，转速要翻倍。']
+},
+{
+ name:'自动接带',goal:'旧卷将尽，新带头怎样接上已经穿过辊组的旧料带？',
+ modes:['识别蓝胶','未识别标记'],
+ steps:['寻找带头|观察新卷圆周上的蓝胶。色标传感器用颜色变化找到新卷的定位标记。','对齐带端|切换到俯视。接带机构将新带头与旧带尾送到接带位置。图中简化了夹紧、切齐和备胶动作。','跨缝贴合|胶带跨过接缝，两端各粘住一段。夹持件在接合时限制料带滑动。','跟踪接头|旧带向右走，把新带带入原来的路径。下游另有接带蓝胶检测，用于识别接头经过。'],
+ compare:'对照模式模拟“定位信号缺失”，动画停在找标记的阶段。实际如何报警和处理由机台程序决定。极芯边上的短蓝贴另见“蓝胶”。',
+ parts:'新卷色标传感器找位置，纠偏机构管带边，接带机构夹住并连接两端，主驱继续送料。',sense:'卷径小、新卷已定位、接头经过是三件事。只看卷径无法知道卷头转到哪里。',source:'9611',caption:'右侧蓝框标有接带蓝胶检测传感器和红蓝标检测传感器。',
+ quiz:['卷径已经测出，找新卷蓝胶还需要什么？|色标传感器|压花辊|吸板真空表|0|卷径提供大小，色标提供圆周位置线索。','接头经过检测位置说明什么？|新卷已用完|极芯已贴胶|带材接缝到达此处|2|检测位置在料带路径上，与整叠极芯的固定胶分属不同环节。']
+},
+{
+ name:'张力控制',goal:'张力就是带材沿长度方向受到的拉力。看摆辊怎样用一段可变长的绕带路径缓冲两端速度差。',
+ modes:['上游短时多送','下游短时多取'],
+ steps:['建立平衡|本例让带材从下方绕过活动辊。气缸通过摆臂施力，两侧带材拉住活动辊。','速度失配|两端送出的长度短时不同。注意活动辊和编码器角度怎样一起变化。','暂存或释放|本图摆辊向下时绕带路径变长，能存入多出来的带；向上时路径变短，把存量让给下游。','回到中位|控制系统根据摆臂位置修正两端供需。先补回累计的长度差，再恢复等速，摆辊才回到中间。'],
+ compare:'看同一套机构朝两个方向摆动。摆辊接近行程端部，代表该方向剩余缓冲空间很小。不同绕带方式的上下方向可能相反。',
+ parts:'电气比例阀按电信号调节气压，气缸通过连杆给摆臂施力。编码器测摆臂转角。压力、臂长和带材夹角都会影响张力。',sense:'角度能反映当前缓存位置。要判断实际带材张力，还要结合受力和机构几何。课件分别列出匀速段和变速段。',source:'9609',caption:'变速段张力摆辊的比例阀、编码器和气缸。匀速段对应 IMG_9607。',
+ quiz:['上游多送，图中活动辊向下，发生了什么？|材料被切断|路径变长、存带增加|卷径变大|1|经过活动辊的两段带材都能增加长度。','摆辊编码器直接测什么？|摆臂转角|带材拉力|料带宽度|0|转角可换算位置，张力还与气缸作用力等因素有关。']
+},
+{
+ name:'纠偏',goal:'俯视一条向右走的料带。边缘偏离目标线后，机器怎样把它带回来？',
+ modes:['偏向上边','偏向下边'],
+ steps:['确定基准|虚线代表目标带边。探头在固定位置观察实际边缘，先把基准记住。','出现跑偏|带材仍向右走，同时沿宽度方向偏移。黄色线段表示实际带边和目标之间的差。','横向修正|纠偏驱动带动放卷或接带平台横向调整，偏差逐渐缩小。图中放大了修正的距离。','再次测边|探头继续看边。如果偏差减小，说明修正方向有效。这种测量、修正、再测量的过程叫反馈控制。'],
+ compare:'换一个跑偏方向，观察修正箭头如何反向。带材向前走多远和带材向旁边偏多少是两个独立问题。',
+ parts:'纠偏传感器测带边，纠偏电机改变横向位置。课件中放卷、接带与模切区域都有相关纠偏说明。',sense:'对照基准、实测带边和平台运动方向。上游已居中，也要看料带到达模具前的状态。',source:'9606',caption:'看“整体纠偏传感器”一栏，课件写有放卷纠偏电机和接带纠偏电机。',
+ quiz:['极片长度稳定，整条带却持续向一边漂，先看什么？|热压温度|卷头颜色|带边偏差和纠偏位置|2|横向漂移首先表现为带边位置变化。','怎样证明一次纠偏起了作用？|电机有声音|再测时带边更接近目标|切刀落下|1|要看修正后的实际结果。']
+},
+{
+ name:'极耳压花',goal:'薄箔容易弯。观察带花纹的辊如何在预留的极耳区域形成浅纹，再看放大截面。',
+ modes:['花纹辊接触','辊间留间隙'],
+ steps:['识别裸箔|左边从侧面看两根辊，橙线代表待加工的薄箔。右边把局部截面放大。','气缸靠近|气缸推动压花辊靠近支承辊。减压阀用来调节供气，接触后才有压印条件。','滚压成形|带材通过时，辊面纹路在薄箔上形成起伏。图中纹形和高度都作了夸张处理。','看加强筋|起伏改变了局部截面形状，能提高特定方向上的抗弯能力。还需要检查有无裂纹、损伤和脏污。'],
+ compare:'把“花纹辊接触”和“辊间留间隙”切换对照。压花改变局部形状，下一课的模切则把轮廓外的余料移走。',
+ parts:'课件列有极耳加强筋气缸、减压阀，控制计划列有负极压花辊与压花后外观。动画用负极裸箔作例子。',sense:'气缸动作、辊面接触和最终压纹是三个观察点。看到了辊转动，还要看箔面上有没有完整印迹。',source:'9607',caption:'A、B 面加强筋相关元件和匀速段张力摆辊。压花质量项目见 IMG_9834。',
+ quiz:['压完花以后，薄箔上发生了什么？|形成局部起伏|长带变成单张|两极已经焊接|0|加强筋改变薄箔截面，主体仍保持连续。','哪项最能直接确认压花结果？|主驱转速|新卷位置|压纹完整且箔面无裂损|2|最终要观察工件本身。']
+},
+{
+ name:'极耳模切',goal:'沿着裸箔边缘看，模具怎样保留一只极耳并移走两侧余料？',
+ modes:['轮廓居中','模切位置偏移'],
+ steps:['送料对位|深色是涂料区，上方金属色是留白。绿色竖虚线表示一张片的预定中心，两条白虚线表示预定切片边界。','模具对准|黄色轮廓表示要切的位置。轮廓中间的金属要留下。图为俯视，模具在实际空间中向材料靠合。','切走余料|轮廓外的金属分离。切口转折处靠近极耳根部，观察这里有没有缺口或变形。','检查肩部|极耳两旁是肩部。对照模式只移动模切轮廓，片身预定边界固定，两侧肩宽随之变化。'],
+ compare:'用对照模式观察“片身宽度相同，极耳位置不同”。示例采用居中设计，实际按产品图纸判断。这里只切出极耳外形，整条料仍连着。',
+ parts:'极耳模具决定形状，模切伺服配合送料节拍，模切纠偏传感器帮助确定料带位置。',sense:'对照料带基准、模具相对位置和成形后的肩宽。偏移可能发生在送料、对位或模切环节。',source:'9612',caption:'课件标有模切纠偏传感器、模切伺服和上吹气元件。',
+ quiz:['极耳刚模切完，料带可能是什么状态？|已成为完整极芯|边上有极耳，主体仍相连|隔膜已包好|1|裁成独立单张是下一种切割任务。','同一设计的两侧肩宽一边变大一边变小，值得先比对什么？|热压时间|胶带厚度|极耳中心和片身基准|2|极耳沿边移动会使两边肩宽反向变化。']
+},
+{
+ name:'极片裁切',goal:'定长的本质是每两次切断之间，材料实际前进了多少。看送料与切刀怎样配合。',
+ modes:['足量送料','模拟打滑'],
+ steps:['主驱送进|两根驱动辊夹住极带，右端从切线处向外伸。绿色标尺表示目标长度。','对照长度|观察实际带头和目标虚线。对照模式下辊转动相同，带材前进得较少。','切刀落下|用停料横切说明上下刀配合。切断发生在固定切线上。真实机台的运动时序由设备设计决定。','单片分离|输送面带走前面一张。观察标尺上留下的实际长度记录，回想偏短在下刀前还是之后出现。'],
+ compare:'对照动画特意让两种模式都走完切断过程，便于看清片长差异。现场是否拦截异常由检测和控制逻辑决定。',
+ parts:'主驱辊负责送料，切刀负责断开，后段皮带接手。动画只看侧面，省略极耳。',sense:'比较主驱转动、实走距离和成品长度。刀口质量另外观察毛刺、掉料和裂口。',source:'9618',caption:'看主驱和切刀的相对位置，切刀右侧出现独立的片。',
+ quiz:['模拟打滑时，片长偏短最早出现在哪里？|下刀前的实际送料|热压卸压时|极芯贴胶时|0|刀落下前，带头就没有到达目标线。','切断后是谁继续带走前面那一张？|上游卷轴|后段输送机构|色标传感器|1|切口已经分开，独立单片需要新的支承和输送。']
+},
+{
+ name:'视觉检测',goal:'让一张片从光源和相机下经过，观察相机看到的轮廓怎样与参考轮廓比对。',
+ modes:['轮廓吻合','极耳缺角'],
+ steps:['移动到视野|左边为侧视，画面模拟透射背光。相机上方看下去，右侧显示俯视轮廓。','照明与采图|片到达指定位置，背光让轮廓与背景产生反差。相机取得图像，再交给程序分析。','提取边缘|右边虚线是参考形状，实线是测得的边。要量出实际尺寸，还需要像素与实际长度的标定关系。','比较结果|本例只比较极耳角部。实际课件把长宽、肩宽、极耳和异物分配给不同检测视野。'],
+ compare:'切换“极耳缺角”。片身尺寸仍相同，局部轮廓已变化。发现异常后还要跟踪对应片的位置，才能让下游处理正确的一张。',
+ parts:'光源提供反差，镜头和 CCD 相机成像，视觉程序提取并判定特征，控制系统把结果与片位对应。',sense:'先看原图能否看清边缘，再看定位、测量和判定。反光、遮挡或模糊也可能影响结果。',source:'9618',caption:'红框看料丝和长度，黄框看宽度、肩宽和极耳，绿框看异物。序号为课件示例。',
+ quiz:['片身长宽都合格，极耳仍可能有哪些问题？|必然完全合格|卷径过大|局部缺角或位置偏移|2|极耳有独立的轮廓和位置要求。','相机发现第一个缺角后，为什么还要跟踪片位？|把结果对应到下游的同一片|提高气缸压力|增加卷径|0|拍照和取料在不同位置，极片会继续前进。']
+},
+{
+ name:'极片搬运',goal:'一张薄片怎样离开皮带，平稳放到接收台？看吸板、薄片和承接面之间的距离。',
+ modes:['吸附建立','吸附未建立'],
+ steps:['皮带到位|极片随皮带到达取料位置。这里先满足物料在位，吸板仍在上方。','下降吸附|吸板靠近薄片，吸孔附近形成压差。蓝绿色灯表示示例中的吸附确认。','抬起横移|确认吸附后先抬离皮带，再平移到右侧。观察薄片是否跟着吸板走。','落片退出|接收面承托住薄片后释放，吸板抬起退出。接收端可以是纠偏台或下一个取放位置。'],
+ compare:'“吸附未建立”模拟等待确认的情况。料在位、吸板到位、吸住料、放好料分别需要证据。真空读数还不能单独确认取片数量。',
+ parts:'输送带送片，吸板提供分布式吸附，升降和横移机构改变位置。课件还列有堵料检测、取料位真空表。',sense:'可以按顺序看物料、位置、真空和交接结果。运动示例没有复刻现场控制程序。',source:'9613',caption:'找皮带堵料检测传感器、除尘升降气缸和取料位吸板真空表。',
+ quiz:['皮带上有片、吸板也下降了，还要确认什么？|极卷重量|吸附是否建立|热压时间|1|到达取片高度与吸住工件是两个状态。','正常放片时，哪种先后关系合理？|悬空先释放|横移前释放|接收面先承托，再释放|2|先承接有助于避免薄片下落时漂移。']
+}
+];
+
+const lab=document.querySelector('#ten');
+const find=selector=>lab.querySelector(selector);
+const canvas=find('canvas'), g=canvas.getContext('2d');
+g.scale(2,2);
+const bg='#102f3b',light='#e6f1f2',steel='#95b4bf',slate='#365966',mint='#65e3c1',amber='#ffce74',orange='#ff9f6e',red='#ff907e',blue='#549fff';
+const clamp=n=>Math.min(1,Math.max(0,n));
+function ease(n){const x=clamp(n);return x*x*(3-2*x)}
+function rect(x,y,w,h,fill=steel,r=4){
+ g.beginPath();g.roundRect(x,y,w,h,r);g.fillStyle=fill;g.fill();
+}
+function line(points,color=steel,width=3,dashed=false){
+ g.beginPath();g.strokeStyle=color;g.lineWidth=width;g.lineJoin='round';g.setLineDash(dashed?[8,7]:[]);
+ points.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.stroke();g.setLineDash([]);
+}
+function arrow(x,y,a,b,color=amber){
+ const angle=Math.atan2(b-y,a-x);
+ line([[x,y],[a,b]],color,4);
+ const ends=[-.48,.48].map(v=>[a-14*Math.cos(angle+v),b-14*Math.sin(angle+v)]);line([ends[0],[a,b],ends[1]],color,4);
+}
+function label(s,x,y,color=light,size=21){
+ g.font='600 '+size+'px system-ui';g.textAlign='center';g.textBaseline='middle';g.fillStyle=color;g.fillText(s,x,y);
+}
+function dot(x,y,r,fill){g.beginPath();g.arc(x,y,r,0,2*Math.PI);g.fillStyle=fill;g.fill()}
+function roll(x,y,r,angle,fill=slate){
+ dot(x,y,r,steel);dot(x,y,r-4,fill);
+ line([[x,y],[x+(r-4)*Math.cos(angle),y+(r-4)*Math.sin(angle)]],light,4);dot(x,y,Math.min(12,r*.28),bg);
+}
+function belt(x,y,w,distance,color=orange){
+ rect(x,y-5,w,10,color,1);
+ for(let u=distance%45;u<w-3;u+=45)rect(x+u,y-5,3,10,'#fff1cc',0);
+}
+function status(text,color=mint){
+ rect(0,363,800,57,'#09232c',0);label(text,400,391,color,22);
+}
+function unwind(t,alt){
+ const close=ease(t-1),run=Math.max(0,t-2)*(alt?220:120);
+ const length=450*ease(t);
+ roll(154,210,96,run/96,'#885c45');
+ roll(351,148,34,run/34);
+ belt(154,114,Math.min(197,length),run);
+ if(length>197)line([[351,114],[368,118],[381,131],[433,209],[452,224],[474,228]],orange,10);
+ if(length>304)belt(474,228,Math.min(278,(length-304)*2),run);
+ roll(550,140+42*close,41,-run/41);roll(550,274,41,run/41);
+ rect(527,54,46,28);rect(544,80,12,22+42*close);
+ label('极卷',154,333);label('伺服驱动卷轴',151,51,light,19);line([[152,69],[152,195]],steel,2,true);label('导辊',351,75);label('压辊气缸',657,68);
+ label('主驱辊',550,335);arrow(634,191,741,191);label('送带',689,161,amber);
+ status(t<1?'从卷面引出料带':t<2?'气缸推动压辊靠近主驱辊':alt?'牵引加快 · 放卷同步加快':'牵引与放卷匹配 · 刻度匀速向右');
+}
+function diameter(t,alt){
+ const shrink=ease(t-1),radius=107-53.5*shrink,D=400-200*shrink;
+ const rpm=alt?30:12000/D;
+ const speed=Math.PI*D*rpm/1000;
+ let turns=0;
+ for(let i=0;i<60;i++)turns+=t/60*(alt?1:1/(1-ease(t*(i+.5)/60-1)/2));
+ roll(226,221,radius,turns*2.8,'#87593f');
+ rect(198,17,56,24);label('固定测距头',108,30);
+ line([[226,41],[226,221-radius]],mint,4);
+ line([[226,221-radius],[226,220]],light,2,true);
+ line([[66,41],[66,221],[226,221]],steel,2,true);
+ label('350 mm',72,106,light,18);
+ label('光束',287,71,mint);label('轴心',151,252);line([[178,247],[221,222]],steel,2);
+ const rows=[['测距',(350-D/2).toFixed(0)+' mm'],['卷径',D.toFixed(0)+' mm'],['转速',rpm.toFixed(1)+' 转/分'],['带速',speed.toFixed(1)+' 米/分']];
+ rows.forEach(([key,value],i)=>{
+  const y=57+i*70;
+  rect(397,y-25,370,54,'#1b414f');label(key,455,y);label(value,635,y,i===3?amber:mint,25);
+ });
+ status(t<1?'示例 · 光束通过轴心方向':alt?'转速固定，卷越小，每分钟放出的带越短':'直径 × π × 每分钟转数 ＝ 每分钟带长');
+}
+function splice(t,alt){
+ if(t<=1||alt){
+  const a=alt?t*2.5:1.95*ease(t);
+  roll(237,209,103,a);
+  if(!alt){g.save();g.translate(237,209);g.rotate(a-1.95);rect(-22,-109,44,21,blue);g.restore()}
+  rect(205,33,64,28);line([[237,62],[237,103]],mint,4);
+  label('色标传感器',105,47);label('新卷',237,334);
+  dot(501,167,11,alt||t<.98?amber:mint);
+  label(alt||t<.98?'等待标记':'识别蓝胶',608,167);
+  label('检测圆周上的位置',594,222,steel);
+  status(alt?'示例等待定位 · 后续接带条件未满足':'新卷转动，蓝胶靠近探头',alt?amber:mint);return;
+ }
+ const gap=66*(1-ease(t-1)),joint=350+258*ease(t-3);
+ const press=ease((t-1.5)*2)-ease((t-2.75)*4);
+ rect(37,174,joint-gap-37,90,'#9a6244');rect(joint+gap,174,760-joint-gap,90,slate);
+ for(const x of [249,436])rect(x,105+65*press,33,98,steel);
+ rect(joint-25,50+124*ease((t-2)*1.4),50,90,blue);
+ label('新带',132,219);label('旧带',698,219);
+ rect(578,83,60,33);line([[608,116],[608,173]],joint>596?mint:amber,4);
+ label('接头检测',608,55);
+ arrow(305,312,496,312);
+ status(t<2?'对齐并压住料带两端':t<3?'胶带覆盖接缝两侧':joint>596?'检测位置有接头经过':'旧带牵引新带向前');
+}
+function dancer(t,alt){
+ const delta=(alt?-1:1)*(ease(t-1)-ease(t-3));
+ const angle=delta*.43,x=183+200*Math.cos(angle),y=220+200*Math.sin(angle);
+ const px=183+107*Math.cos(angle),py=220+107*Math.sin(angle);
+ const cyl=Math.atan2(py-87,px-195);
+ g.save();g.translate(195,87);g.rotate(cyl);
+ rect(0,-6,Math.hypot(px-195,py-87),12,steel);
+ rect(-4,-15,85,30,'#5695ae');g.restore();
+ line([[183,220],[x,y]],steel,13);
+ roll(183,220,26,angle);dot(px,py,8,amber);
+ label('编码器',167,268);label('气缸',196,53);
+ roll(324,87,22,t*2);roll(484,87,22,t*2);
+ const a=Math.atan2(y-87,x-324)-Math.acos(44/Math.hypot(y-87,x-324));
+ const b=Math.atan2(y-87,x-484)+Math.acos(44/Math.hypot(y-87,x-484));
+ roll(x,y,22,-t*2);
+ g.beginPath();g.moveTo(267,65);g.arc(324,87,22,-Math.PI/2,a);
+ g.arc(x,y,22,a+Math.PI,b-Math.PI,true);
+ g.arc(484,87,22,b,Math.PI*1.5);
+ g.lineTo(739,65);g.strokeStyle=orange;g.lineWidth=6;g.stroke();
+ label('进带',311,30);label('出带',659,30);arrow(580,103,729,103);
+ line([[356,220],[510,220]],steel,1,true);label('中位',550,220,steel);
+ if(Math.abs(delta)>.1)arrow(523,220,523,y);
+ label('摆辊',x+8,y+43,mint);
+ rect(33,137,118,44,'#26746d');label('比例阀',92,159);
+ line([[151,159],[167,159],[167,100],[202,100]],mint,3);
+ label('缓存量',673,180);rect(608,209,131,19,slate);rect(608,209,65+delta*58,19,mint);
+ status(t<1?'两端等速 · 缓存位置稳定':t>3?'补偿累计长度差，摆辊回到中位':alt?'出带快，路径缩短，释放缓存':'进带快，路径变长，增加缓存');
+}
+function edge(t,alt){
+ const deviation=(alt?1:-1)*64*(ease(t-1)-ease(t-2));
+ const y=137+deviation;
+ rect(86,y,628,123,'#9c6c4e');belt(86,y+22,628,t*92);line([[106,y],[714,y]],orange,4);
+ rect(60,y-17,46,157,steel);label('电机移动平台',123,38);rect(41,100,13,213,slate);rect(26,y+43,46,32,mint);
+ line([[38,137],[748,137]],mint,3,true);
+ label('目标边线',670,110,mint);
+ rect(397,32,68,34);label('测边探头',539,47);line([[431,66],[431,y]],light,3);
+ if(Math.abs(deviation)>8)arrow(485,y,485,137);
+ arrow(559,y+81,684,y+81);label('走带',618,y+103);
+ status(Math.abs(deviation)<1?'实际带边与目标线重合':(alt?'向下':'向上')+'偏移 · 黄箭头指向修正方向');
+}
+function emboss(t,alt){
+ const closing=alt?0:ease(t-1),length=clamp(t-2),a=-length*170/49;
+ const top=115+54*closing;
+ rect(162,20,70,38,steel);rect(188,57,17,top-94);
+ label('加强筋气缸',85,39);roll(197,top,49,a);
+ for(let i=0;i<14;i++){
+  const angle=a+i*Math.PI/7;dot(197+48*Math.cos(angle),top+48*Math.sin(angle),5,amber);
+ }
+ roll(197,277,51,-a);belt(37,224,341,length*170);
+ label('压花辊',78,top);label('支承辊',91,308);
+ arrow(267,183,369,183);
+ rect(419,60,348,232,'#1b414e');label('箔材截面 · 放大',593,99);
+ const pts=[];
+ for(let x=0;x<=288;x++)pts.push([450+x,190-(x<length*288&&!alt?17*(1-Math.cos(x*Math.PI/24)):0)]);
+ line(pts,orange,6);line([[450,238],[738,238]],steel,2,true);
+ label(alt?'表面平直':'观察压纹起伏',591,267,light,18);
+ status(alt?'辊面没有接触，示例中没有形成压纹':t<2?'花纹面逐渐靠近薄箔':'滚动压印 · 保留连续金属箔');
+}
+function die(t,alt){
+ g.save();g.translate(-14,27);g.scale(.72,.85);
+ const shift=alt?64:0,center=400+shift,cut=ease(t-2),fall=ease(t-1);
+ rect(55,189,690,117,'#596b77');
+ rect(center-54,112,108,77,'#d39a6d');
+ g.save();g.globalAlpha=1-cut;
+ rect(55,112-80*cut,center-109,77,'#d39a6d');rect(center+54,112-80*cut,691-center,77,'#d39a6d');g.restore();
+ line([[400,55],[400,326]],mint,2,true);
+ for(const x of [177,623])line([[x,83],[x,332]],light,2,true);
+ label('预定片宽',400,340);
+ if(t>=1){
+  g.save();g.globalAlpha=fall;
+  line([[56,189],[center-54,189],[center-54,112],[center+54,112],[center+54,189],[745,189]],amber,4,true);
+  g.restore();
+ }
+ label('金属留白',130,55);label('涂料区',305,274);
+ if(t>2.65){
+  label('极耳',center,80,amber);
+  for(const [a,b] of [[177,center-54],[center+54,623]]){
+   line([[a,213],[b,213]],amber,3);label('肩宽',(a+b)/2,238,amber,18);
+  }
+ }
+ g.restore();
+ rect(545,22,240,324,'#1b414f');
+ label('模具侧视',665,54);
+ const stroke=ease(t-1)-ease((t-2)*1.65);
+ rect(638,83,54,33,steel);rect(655,116,20,15+60*stroke,steel);
+ rect(598,130+60*stroke,134,28,'#7197a6');
+ rect(644,158+60*stroke,42,20,amber);
+ rect(567,239,74,32);rect(689,239,74,32);
+ rect(560,230,82,8,orange);rect(688,230,82,8,orange);
+ if(cut<.94)rect(644,230+86*cut,42,8,orange);
+ label(t<1?'上模待机':t<2?'上模下行':t<3?'退模 · 排废':'等待下一次送料',665,314,mint,18);
+ status(alt?'模切轮廓偏右 · 左肩宽、右肩窄':'极耳中心与示例中心线重合');
+}
+function cutting(t,alt){
+ const feed=ease(t),L=(alt?164:241)*feed;
+ const blade=ease(t-2)-ease((t-3)*3),travel=110*ease(t-3);
+ roll(166,157,43,-feed*5.6);roll(166,253,43,feed*5.6);
+ belt(32,205,299,L);
+ rect(331+travel,200,L,10,orange,1);
+ rect(300,76+99*blade,62,25);rect(325,101+99*blade,12,10,amber);
+ rect(300,211,62,23);rect(372,229,345,19,slate);
+ label('主驱辊',166,86);label('切刀',331,46);
+ line([[572,82],[572,272]],mint,3,true);label('目标线',572,54,mint);
+ line([[331,269],[331,290],[572,290],[572,269]],mint,3);
+ label('目标长度',451,321,mint);
+ if(t>=1){line([[331,259],[331+L,259]],amber,5);label('实际送料',438,238,amber,18)}
+ status(t<1?'看带头能否到达目标线':alt?'辊面行程相同，带材实际前进较少':'带头到达目标，裁断后单片向右移走');
+}
+function vision(t,alt){
+ const enter=ease(t),capture=ease(t-1),inspect=ease(t-2);
+ rect(34,257,319,33,capture>.4?'#ffe8a2':steel);
+ label('背光源',192,317);
+ rect(152,51,84,55,steel);rect(170,106,48,30,slate);
+ label('CCD',193,78,bg);label('相机',104,78);
+ g.save();g.globalAlpha=.23*capture;g.fillStyle=amber;
+ g.beginPath();g.moveTo(174,136);g.lineTo(214,136);g.lineTo(320,257);g.lineTo(63,257);g.fill();g.restore();
+ rect(16+101*enter,224,158,11,orange);
+ label('待测片',190,194);
+ rect(392,39,374,297,'#254954');label('俯视轮廓',577,67);
+ const shape=[[475,292],[475,151],[544,151],[544,105],[606,105],[606,151],[677,151],[677,292],[475,292]];
+ if(capture>0){
+  g.save();g.globalAlpha=capture;
+  const real=shape.slice();if(alt)real.splice(4,1,[580,105],[606,133]);
+  line(real,light,4);g.fillStyle='#658795';g.fill();
+  g.globalAlpha=inspect;line(shape,amber,3,true);g.restore();
+ }
+ if(t>3){
+  if(alt){g.strokeStyle=red;g.lineWidth=4;g.beginPath();g.arc(600,112,31,0,Math.PI*2);g.stroke()}
+  label(alt?'缺角':'吻合',575,224,alt?'#ffe0d1':mint,25);
+ }
+ status(t<=2?'左侧为成像示意 · 右侧为采集画面':t<=3?'黄虚线为参考轮廓 · 白线为实测轮廓':alt?'极耳右上角缺失，记录异常片位':'本例轮廓吻合');
+}
+function pickup(t,alt){
+ const lift=alt?0:ease((t-2)*2),move=alt?0:ease((t-2.5)*2);
+ const down=alt?0:ease((t-3)*2),out=alt?0:ease((t-3.5)*2);
+ const x=211+372*move,y=118+134*(ease(t-1)-lift+down-out);
+ const hold=!alt&&t>=2&&t<3.5;
+ rect(33,274,338,42,slate);rect(448,274,303,42,slate);
+ for(let i=0;i<6;i++)roll(62+i*55,295,18,ease(t)*4);
+ label('取料皮带',205,339);label('接收台',586,339);
+ rect(90,51,621,17);rect(x-17,68,34,y-68,steel);
+ rect(x-100,y-14,200,20,steel);
+ for(let i=-2;i<=2;i++)rect(x+i*38-9,y+6,18,6,hold?mint:blue);
+ rect(25+96*ease(t)+372*move,264-134*(lift-down),180,10,orange,1);
+ dot(48,29,8,hold?mint:steel);label(hold?'吸附确认':'未吸附',122,29,hold?mint:steel);
+ label('升降＋横移',597,29);label('真空吸板',x+65,y-33,light,17);
+ status(alt&&t>=2?'没有吸附确认 · 示意停在取料位':t<2?'等片到位，吸板下降':t<3?'先抬离皮带，再水平移动':t<3.5?'下降到接收面':'放片后吸板退出');
+}
+
+const draws=[unwind,diameter,splice,dancer,edge,emboss,die,cutting,vision,pickup];
+let which=0,time=0,alt=false,playing=false,sequence=false,last=0,phase=-1,answers={};
+const key='zstackLessons-v1';
+try{answers=JSON.parse(localStorage.getItem(key))||{}}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(answers))}catch{}}
+function button(parent,text,action){
+ const el=document.createElement('button');el.textContent=text;el.onclick=action;find(parent).append(el);return el
+}
+function active(parent,i){Array.from(find(parent).children).forEach((el,j)=>el.setAttribute('aria-pressed',i===j))}
+function redraw(){
+ const u=units[which],i=Math.max(0,Math.ceil(time)-1);
+ g.fillStyle=bg;g.fillRect(0,0,800,420);draws[which](time,alt);
+ find('#clockRange').value=time;
+ find('#backStep').disabled=!time;find('#forwardStep').disabled=time>=4;
+ if(i===phase)return;
+ phase=i;active('.phases',i);
+ const [title,caption]=u.steps[i].split('|');
+ find('#transcript').innerHTML='<strong>'+(i+1)+' / 4　'+title+' · '+(alt?'正常流程参考':'动作说明')+'</strong><p>'+caption+'</p>';
+ 
+}
+function pause(){playing=false;sequence=false;find('#run').textContent='播放';find('#sequence').textContent='连续播放十课'}
+function play(){
+ if(time>=4)time=0;
+ last=performance.now();playing=true;find('#run').textContent='暂停';
+ if(sequence)find('#sequence').textContent='停止连播';
+ redraw()
+}
+function tick(now){
+ if(playing){
+ time=Math.min(4,time+Math.max(0,Math.min(100,now-last))*Number(find('#speed').value)/3400);last=now;
+ redraw();
+ if(time>=4){
+ if(sequence&&which<9){selectUnit(which+1);sequence=true;play()}else pause()
+ }
+ }
+ requestAnimationFrame(tick)
+}
+function seek(n){pause();time=Math.max(0,Math.min(4,n));phase=-1;redraw()}
+function mode(value){
+ alt=value;phase=-1;
+ ['#normal','#alternate'].forEach((s,i)=>find(s).setAttribute('aria-pressed',i===Number(alt)));
+ redraw()
+}
+function exercises(){
+ find('#questions').replaceChildren();find('#reviewList').replaceChildren();
+ let score=0,total=0;
+ units.forEach((u,k)=>{
+ let missed=false;
+ u.quiz.forEach((q,j)=>{
+ const [question,a,b,c,right,why]=q.split('|'),id=k*2+j,chosen=answers[id],done=chosen!==undefined;
+ if(done){total++;if(chosen===Number(right))score++;else missed=true}
+ if(k!==which)return;
+ const div=document.createElement('div');div.className='question';div.innerHTML='<b>'+(id+1)+'．'+question+'</b>';
+ [a,b,c].forEach((s,n)=>{
+ const el=document.createElement('button');el.textContent=s;el.disabled=done;
+ if(done)el.className=n===Number(right)?'good':n===chosen?'wrong':'';
+ el.onclick=()=>{answers[id]=n;save();exercises()};div.append(el)
+ });
+ if(done){const reason=document.createElement('p');reason.className='reason';reason.textContent=(chosen===Number(right)?'答对了。':'再想一想。正确答案是“'+[a,b,c][right]+'”。')+why;div.append(reason)}
+ find('#questions').append(div)
+ });
+ if(missed)button('#reviewList','复习 · '+u.name,()=>jump(k))
+ });
+ find('#result').textContent='已答 '+total+' / 20　答对 '+score+' 题'+(total===20?' · '+score*5+'%'+(score>=18?'　达到练习目标':''):'');
+ find('.meter div').style.width=score*5+'%';
+}
+function selectUnit(n){
+ pause();which=n;time=0;const u=units[n];active('#units',n);
+ find('#unitTitle').textContent=(n+1)+' / 10　'+u.name;
+ find('#unitGoal').textContent=u.goal;
+ find('#normal').textContent=u.modes[0];find('#alternate').textContent=u.modes[1];
+ find('.phases').replaceChildren();
+ u.steps.forEach((s,i)=>button('.phases',(i+1)+' '+s.split('|')[0],()=>seek(i+1)));
+ find('#compare').textContent=u.compare;
+ find('#mechanism').innerHTML='<dt>谁在动</dt><dd>'+u.parts+'</dd><dt>看哪里</dt><dd>'+u.sense+'</dd>';
+ find('#unitImage summary').textContent='展开培训资料 · IMG_'+u.source+'　'+u.name;
+ find('#unitImage img').loading='lazy';find('#unitImage img').src=images[u.source];find('#unitImage img').alt=u.caption;
+ find('#unitImage figcaption').textContent=u.caption;
+ find('#lastUnit').disabled=n===0;find('#nextUnit').disabled=n===9;
+ find('#continueUnit').textContent=n===9?'回到第一课':'下一课 · '+units[n+1].name;
+ mode(false);exercises()
+}
+function jump(n){selectUnit(n);find('#unitView').scrollIntoView();play()}
+units.forEach((u,n)=>button('#units',String(n+1).padStart(2,'0')+' '+u.name,()=>jump(n)));
+find('#lastUnit').onclick=()=>jump(which-1);
+find('#nextUnit').onclick=find('#continueUnit').onclick=()=>jump((which+1)%10);
+find('#normal').onclick=()=>{pause();mode(false);if(!time)play()};
+find('#alternate').onclick=()=>{pause();mode(true);if(!time)play()};
+find('#run').onclick=()=>playing?pause():play();
+find('#backStep').onclick=()=>seek(Math.ceil(time)-1);
+find('#forwardStep').onclick=()=>seek(Math.floor(time)+1);
+find('#clockRange').oninput=e=>seek(+e.target.value);
+find('#rewind').onclick=()=>{seek(0);play()};
+find('#sequence').onclick=()=>{if(sequence)return pause();selectUnit(0);sequence=true;play()};
+find('#resetScore').onclick=()=>{if(!Object.keys(answers).length||confirm('清空十课的答题记录，重新练习吗？')){answers={};save();exercises()}};
+selectUnit(0);requestAnimationFrame(tick);
+
+})();</script>
+<section id="ear"><small>第一课　/　先从上往下看</small>
+<h2>极耳从哪里来？看一条金属箔变成三张极片</h2>
+<p>盯住中间那颗黄色小点。它标在一开始就有的金属箔上。等周围的余料切走，你会看到这块金属留在片身上，成了极耳。</p>
+<div class="lesson" id="tabFilm">
+<div class="controls"><button data-pole="plus" aria-pressed="true">正极 · 铝箔</button><button data-pole="minus" aria-pressed="false">负极 · 铜箔</button><button id="bare">透视涂层</button></div>
+<canvas width="1440" height="990" aria-label="金属箔涂布、极耳模切、裁断、单片结构及正负极对照"></canvas>
+<div class="controls"><button class="play">播放</button><button class="prev">上一步</button><button class="next">下一步</button><button class="reset">从头看</button><input type="range" aria-label="极耳动画进度" min="0" max="6" step=".001" value="0"><select aria-label="极耳动画速度"><option value="1">正常</option><option value=".5">慢速</option></select></div>
+<div class="tabs"></div><div class="read" aria-live="polite"></div></div>
+<style>#tabFilm button[aria-pressed=true]{background:#115b5b;color:white}#tabFilm .read{min-height:0}#ear details img{width:100%;margin-top:12px}</style>
+<aside><b>试着点一下“透视涂层”</b>　停在“看单片”，观察极耳根部和片身里面的金属箔怎样连成一体。透视只改变显示效果。黄色小点用于追踪材料，图中比例和颜色为教学示意。</aside>
+<p>课件中的切断机接收已经制好的正、负极卷。动画把上游涂布也画出来，帮助理解留白的来源。实际制片还包括干燥、辊压、分切等环节，动画省略了这些工序。三张片表示料带上的三个相邻位置，切线同时出现是为了便于观察。</p>
+<details><summary>对照 IMG_9837 · 为什么课件里极耳在右边？</summary><p>下面是单片的横放视图。把动画里耳朵朝上的单片顺时针转 90°，极耳就到右端了。课件标注的“敷料”对应动画里的深色涂层区域。</p><img loading="lazy" decoding="async" width="1180" height="686" src="images/82aec9f11f87a3d00210.jpg" alt="课件中的正极片与负极片"></details>
+<details><summary>极耳什么时候需要焊接？</summary><p>图中这一体式极耳在模切后已经连着片身。到叠片时，每张片都带着自己的极耳。等多张片叠好，再把正极耳收成一束、负极耳收成另一束，分别连接到对应的引出件。这里的焊接负责把多层电流汇集起来。</p></details>
+</section>
 <script>
 (()=>{
-const form=document.querySelector('form'),status=document.querySelector('p'),button=document.querySelector('button'),input=document.querySelector('input'),notes=location.search==='?notes';
-let code='';
-if(location.hash.startsWith('#k=')){code=location.hash.slice(3);history.replaceState(null,'',location.pathname+location.search)}
-else try{code=sessionStorage.getItem('studyAccess')||localStorage.getItem('studyAccess')||''}catch{}
-const hash=location.hash;
-async function openPage(s){
- if(!crypto.subtle){status.textContent='请在支持 HTTPS 的浏览器中打开。';return}
- if(!/^\d{4}$/.test(s)){status.textContent='请输入四位数字访问码。';return}
- button.disabled=true;status.textContent='正在读取加密资料…';
- let buf;
- try{
- const res=await fetch(notes?'faceb86994c45a20.bin':'e68e97d8fd70fea2.bin');if(!res.ok)throw Error();
- buf=await res.arrayBuffer()
- }catch{status.textContent='资料加载失败，请检查网络后重试。';button.disabled=false;return}
- try{
- const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(s),'PBKDF2',false,['deriveKey']);
- const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:new Uint8Array(buf,0,16),iterations:1000000},base,{name:'AES-GCM',length:256},false,['decrypt']);
- const raw=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(buf,16,12)},key,new Uint8Array(buf,28));
- const [source,pics]=JSON.parse(new TextDecoder().decode(raw));
- const html=source.replace(/@@PICTURE(\d+)@@/g,(_,i)=>pics[i]);
- try{sessionStorage.setItem('studyAccess',s)}catch{}
- window.studyToken=s;
- document.open();document.write(html);document.close();
- if(hash)requestAnimationFrame(()=>document.getElementById(hash.slice(1))?.scrollIntoView());
- }catch{status.textContent='无法打开，请重新扫码或核对访问码。';button.disabled=false}
+const host=document.querySelector('#tabFilm');
+const q=s=>host.querySelector(s);
+const ctx=q('canvas').getContext('2d');
+ctx.scale(1.5,1.5);
+const chapters=[
+ ['认箔材','先看一条金属箔','金属箔是极片的导电底层，也叫集流体。','黄点标出未来极耳的位置。'],
+ ['涂布留白','给主体涂料，边上留白','深色区域涂上电极材料。上边留出一条裸露的金属。','“留白”指这部分没有涂料，仍然有金属箔。'],
+ ['模切极耳','切掉多余的裸箔','看虚线围出的轮廓。多余的箔被移走，黄点留了下来。','留下的金属小舌片就是极耳，下面的片身还连在一起。'],
+ ['裁成单片','沿片身切开，得到三张片','每两只极耳之间切一刀，把连续的片身分开。','每张片都带着自己的极耳。'],
+ ['看单片','跟住中间这张极片','涂层下的金属箔一直延伸到极耳。','图中极耳和片身里的金属箔原本就是同一片。'],
+ ['对比正负极','正、负极分别制作','正极的金属底层和极耳用铝箔，负极用铜箔。','实际叠片时，两种极片交替放置，中间用隔膜隔开。']
+];
+const white='#f3f7f5', gold='#ffd064', navy='#102f3b';
+let minus=false,transparent=false,time=0,playing=false,last=0,raf=0;
+function ease(x){x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)}
+function box(x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(x,y,w,h)}
+function text(s,x,y,size=26,color=white,align='center'){
+ ctx.fillStyle=color;ctx.font='600 '+size+'px system-ui';ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(s,x,y);
 }
-form.onsubmit=e=>{e.preventDefault();openPage(input.value.trim())};
-if(code)openPage(code)
+function line(x,y,a,b,color=gold){
+ ctx.strokeStyle=color;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(a,b);ctx.stroke();
+}
+function foil(isCopper){
+ const gradient=ctx.createLinearGradient(0,155,0,490);
+ const colors=isCopper?['#f6ae77','#ffdbb4','#c87845']:['#aac2d2','#f4fafc','#99b4c5'];
+ colors.forEach((c,i)=>gradient.addColorStop(i/2,c));return gradient;
+}
+function mark(x,y){
+ ctx.beginPath();ctx.arc(x,y,10,0,7);ctx.fillStyle=gold;ctx.fill();ctx.strokeStyle=navy;ctx.lineWidth=3;ctx.stroke();
+}
+function sheet(x,y,copper,width=220,height=230){
+ box(x-39,y-65,78,66,foil(copper));box(x-width/2,y,width,height,foil(copper));
+ ctx.save();ctx.globalAlpha=transparent?.16:1;
+ box(x-width/2,y,width,height,copper?'#5e5251':'#435971');ctx.restore();
+}
+function draw(t){
+ const index=Math.min(5,Math.max(0,Math.ceil(t)-1)),entry=chapters[index];
+ box(0,0,960,660,navy);
+ text((index+1)+' / 6',40,43,23,gold,'left');
+ text(entry[1],480,48,34);
+ if(index<5)text(minus?'负极 · 铜箔':'正极 · 铝箔',922,44,22,'#bddeeb','right');
+ const paint=ease((t-1)*1.35),trim=ease((t-2.32)*2.1),gap=ease((t-3.38)*2.4),focus=ease((t-4)*1.8);
+ const pole=minus?'铜箔':'铝箔';
+ if(index<5){
+  const reveal=index===4&&!transparent?ease((t-4.46)*4)*(1-ease((t-4.86)*8)):0;
+  const offset=260*gap*.27+focus*370;
+  for(let i=0;i<3;i++){
+   const x=480+(i-1)*(240+offset);
+   sheet(x,238,minus,240,245);
+   if(reveal>0){ctx.save();ctx.globalAlpha=reveal*.87;box(x-120,238,240,245,foil(minus));ctx.restore()}
+   if(trim<1){
+    ctx.save();ctx.globalAlpha=1-trim;
+    for(const edge of [-120,39])box(x+edge,173-100*trim,81,65,foil(minus));
+    ctx.restore();
+   }
+  }
+  if(t<=2.32){
+   box(120,173,720,65,foil(minus));
+   if(paint<1)box(120+720*paint,238,720*(1-paint),245,foil(minus));
+  }
+  mark(480,204);
+  if(index===0){text('连续的'+pole,480,360,38,navy);text('这块金属会留下来',480,119,24,gold);line(480,138,480,191)}
+  if(index===1){
+   text('留白区 · 裸露的'+pole,480,122,25);line(590,139,590,184,white);
+   if(paint>.65)text('涂料区',480,362,29,transparent?navy:white);
+  }
+  if(index===2){
+   ctx.save();ctx.setLineDash([8,6]);
+   for(const x of [240,480,720]){
+    for(const side of [-1,1]){
+     line(x+side*39,173,x+side*39,238);line(x+side*39,238,x+side*120,238);
+    }
+   }
+   ctx.restore();
+   text(trim>.7?'保留的极耳':'沿黄线模切',480,119,26,gold);line(480,140,480,188);
+   text('主体还连着',480,369,28);
+  }
+  if(index===3){
+   const length=ease((t-3)*2.8);
+   for(const x of [360,600])line(x,238,x,238+245*length,'#ffbe63');
+   text('裁断线',480,117,24,gold);line(426,126,360,230);line(533,126,600,230);
+   if(gap>.65)for(let i=0;i<3;i++)text('第'+(i+1)+'张',480+(i-1)*(240+offset),365,27);
+  }
+  if(index===4&&focus>.76){
+   text('极耳 · 裸'+pole,645,195,26,gold,'left');line(525,200,625,200);
+   text('极耳根部',250,237,24,white);line(320,237,442,237,white);
+   text(transparent||reveal>.5?'金属底层':'涂料区',480,365,28,transparent||reveal>.5?navy:white);
+   text('片身',700,365,26);line(607,365,662,365,white);
+  }
+ }else{
+  const spread=ease((t-5)*2);
+  for(const copper of [false,true]){
+   const x=480+(copper?1:-1)*(124+spread*96);
+   sheet(x,226,copper,202,216);
+   text(copper?'铜箔极耳':'铝箔极耳',x,122,24,gold);
+   line(x,140,x,175);
+   text(copper?'负极涂层':'正极涂层',x,337,26,transparent?navy:white);
+   text(copper?'负极片 −':'正极片 ＋',x,484,27);
+  }
+ }
+ box(0,533,960,127,'#09242e');
+ text(entry[2],480,574,25);text(entry[3],480,619,24,'#9bdfd2');
+}
+function refresh(){
+ draw(time);q('input').value=time;
+ const index=Math.max(0,Math.ceil(time)-1);
+ q('.play').textContent=playing?'暂停':time===6?'重播':'播放';
+ [...q('.tabs').children].forEach((b,i)=>b.classList.toggle('active',i===index));
+ q('.read').textContent=chapters[index].slice(2).join('');
+}
+function seek(v){cancelAnimationFrame(raf);playing=false;time=Math.max(0,Math.min(6,v));refresh()}
+function tick(now){
+ time=Math.min(6,time+Math.min(now-last,100)*Number(q('select').value)/4500);last=now;
+ if(time>=6)playing=false;
+ refresh();if(playing)raf=requestAnimationFrame(tick);
+}
+chapters.forEach(([name],i)=>{
+ const b=document.createElement('button');b.textContent=name;b.onclick=()=>seek(i+1);q('.tabs').append(b);
+});
+q('.play').onclick=()=>{
+ if(playing)return seek(time);
+ if(time===6)time=0;
+ playing=true;last=performance.now();raf=requestAnimationFrame(tick);
+};
+q('.prev').onclick=()=>seek(Math.ceil(time)-1);
+q('.next').onclick=()=>seek(Math.floor(time)+1);
+q('.reset').onclick=()=>seek(0);
+q('input').oninput=e=>seek(+e.target.value);
+host.querySelectorAll('[data-pole]').forEach(button=>button.onclick=()=>{
+ minus=button.dataset.pole==='minus';
+ host.querySelectorAll('[data-pole]').forEach(b=>b.setAttribute('aria-pressed',b===button));
+ if(time>5)seek(5);else refresh();
+});
+q('#bare').onclick=()=>{
+ transparent=!transparent;q('#bare').textContent=transparent?'恢复涂层':'透视涂层';
+ seek(time<=1?5:time);
+};
+refresh();
 })();
-</script></html>
+</script>
+<section id="blue"><small>第一课　/　放卷、接带与极芯贴胶</small>
+<h2>同样是蓝胶，贴在什么地方？</h2>
+<p>沿着带材看。<b>横跨两段料带接缝</b>，考虑换卷接带；<b>沿白色极芯两边隔一段贴一小块</b>，考虑叠好后的固定胶。先看下面两个场景，左边处理一条带，右边处理一整叠。</p>
+<div class="lesson" id="blueDemo"></div>
+<div class="pair">
+<figure><button aria-label="放大新卷定位说明"><img loading="lazy" decoding="async" width="1240" height="586" src="images/dd952b4cd4e9c43462c2.jpg" alt="上下放卷色标传感器通过新卷蓝胶带定位"></button><figcaption><b>放卷端｜IMG_9606</b><br>看右下角“上下放卷色标传感器”。圆卷转动时，传感器识别新卷上的蓝胶带，为自动接带提供位置基准。</figcaption></figure>
+<figure><button aria-label="放大极芯边缘蓝贴"><img loading="lazy" decoding="async" width="530" height="303" src="images/a3a830080479a04ad25c.jpg" alt="极芯两条长边上间隔排列的蓝色短胶"></button><figcaption><b>极芯端｜IMG_9829 局部</b><br>课件用这张照片展示“极芯发软”。看两边的短蓝贴，和 IMG_9700 的贴胶位置示意相符。蓝贴的用途按位置推断，这张照片本身没有给出缺陷原因。</figcaption></figure></div>
+<h3>换卷时，为什么要让机器看得见蓝胶？</h3>
+<p>想象旧卷快用完了，旧带已经穿过许多根辊。把新卷带头接到旧带尾端，后面的辊继续牵引，旧带便能把新带带入原有路径，减少重新穿带的工作。这里有两个问题要解决。</p>
+<dl><dt>新卷转到哪里了？</dt><dd>量卷径的传感器知道卷还有多大。要知道新卷圆周上的指定位置转到哪里，还要靠一个能认出的标记。本机用色标传感器找新卷蓝胶带。蓝色在这里提供可识别的颜色特征。</dd>
+<dt>接头走到哪里了？</dt><dd>接头经过下游时，胶带会让局部厚度和表面特征发生变化。识别它，控制系统才有依据跟踪受影响的区段。课件列有两只接带蓝胶检测传感器，具体要隔离多少片、在哪一站处理，需结合这台机的程序。</dd></dl>
+<details><summary>看接带蓝胶检测传感器 1、2 和红蓝标检测传感器</summary><figure><button aria-label="放大接带检测示意图"><img loading="lazy" decoding="async" width="1115" height="565" src="images/110397f97b94451a5380.jpg" alt="走带路径边的蓝胶检测和红蓝标检测"></button><figcaption>IMG_9611｜右边三个蓝框分别列出接带蓝胶检测传感器 1、红蓝标检测传感器、接带蓝胶检测传感器 2。课件将这些检测点分开列出。新卷定位用的蓝胶与后续接缝处的胶具体是不是同一条，照片没有交代。</figcaption></figure></details>
+<h3>极芯已经叠齐，为什么还要贴几小段胶？</h3>
+<p>叠片时有压爪帮忙保持位置。一旦把整叠移出叠台，夹持位置就要变化。想象把一摞薄纸从桌上搬起来，中间几张容易滑动，最外层也可能翘起。分段贴胶把外层和边缘约束住，帮助整叠在搬运、等待和进入后续工位时保持形状。极耳仍要留给后面的电连接。</p>
+<p>IMG_9700 画出分切后两边贴胶。IMG_9786.MOV 约 00:39 的 T30 轴表列出前、后贴胶横移和升降。横移可以把贴胶头送到目标位置，升降使它靠近或离开工件。贴几段、怎样包边、用什么胶材，要看产品图纸和材料规格。凭蓝色无法确定胶带基材、胶种或耐温等级。</p>
+<details><summary>看分切、贴胶的产品图和 T30 伺服轴</summary>
+<figure><button aria-label="放大贴胶位置"><img loading="lazy" decoding="async" width="1160" height="375" src="images/81bc0f6d0aea95390bd6.jpg" alt="课件中的分切和贴胶位置"></button><figcaption>IMG_9700｜看最右侧单件，沿两条长边分布着小色块。这里的分切对象是连在一起的极芯。</figcaption></figure>
+<figure><button aria-label="放大贴胶轴名"><img loading="lazy" decoding="async" width="1199" height="338" src="images/6c8492b60b1030bfb81e.jpg" alt="贴胶与极耳焊接轴名"></button><figcaption>IMG_9786.MOV｜T30-KE16 至 KE19 对应后贴胶横移、后贴胶升降、前贴胶横移、前贴胶升降。T40 是极耳焊接。</figcaption></figure></details>
+<p class="ref">动画把定位、接带和极芯贴胶放在一起比较，两个场景处于不同工序。接缝画法、贴胶数量和动作顺序仅作原理演示。通用原理参考 <a href="https://patents.google.com/patent/CN222820962U/zh">换卷接带机构</a> · <a href="https://patents.google.com/patent/CN212303752U/zh">叠片电芯固定胶</a>。</p>
+</section>
+<section id="machines"><small>第一课　/　工艺与机构对照</small><h2>从极卷到取片，谁在做什么？</h2>
+<p>工艺说的是材料要发生什么变化，机构说的是谁完成动作，传感器告诉控制系统动作或材料状态。拿极耳模切举例，要留下规定的极耳轮廓，模具负责切，纠偏传感器帮助找准料带位置，后面的相机检查切出来的形状。</p>
+<figure><button aria-label="放大切断机工艺流程"><img loading="lazy" decoding="async" width="1005" height="269" src="images/fd7b3d881bda77f5a4fa.jpg" alt="从极卷到极耳模切再到极片裁切的课件示意"></button><figcaption>IMG_9605｜中图上边已经有三个极耳，下面还是一整条。右图的三张片已经分开。上方动画从裸箔讲起，现场切断机由制好的极卷开始。</figcaption></figure>
+<dl>
+<dt>放卷与牵引</dt><dd>上下放卷轴托住卷料。光电测距传感器测卷径，控制系统结合送料节拍匹配放卷速度。主驱辊和压辊夹着带材送进。见 IMG_9606、9608。</dd>
+<dt>张力与缓存</dt><dd>放卷送得快、后端暂时吃料慢，多出来的一段带材需要地方放。摆辊移动能改变绕带路径的长度，暂存或释放带材。编码器读摆辊位置，气缸与比例阀配合调节作用力。见 IMG_9607、9609。</dd>
+<dt>纠偏与接带</dt><dd>边缘传感器观察料带有没有向一侧跑，纠偏电机调整横向位置。换卷时还要找新卷带头，胶带和色标检测在上面的动画里可见。见 IMG_9606、9611。</dd>
+<dt>极耳压花</dt><dd>课件提到负极极耳加强筋。可以想象把一张薄纸压出几道浅纹，弯起来的难易程度会改变。压花辊使薄箔形成纹路，帮助抵抗弯折。还要看压后有无裂纹、破损和压伤。见 IMG_9607、9834。</dd>
+<dt>极耳模切</dt><dd>送料让留白区进入模具，纠偏帮助对准边缘，模具去掉多余金属。此处看耳根、肩部和模切轮廓。见 IMG_9612、9837。</dd>
+<dt>裁断与检测</dt><dd>切刀把带材断成单片。相机按位置检查长度、料丝、宽度、肩宽、极耳和异物。片长合格的同时，耳根仍可能有局部缺陷。见 IMG_9618。</dd>
+<dt>除尘和送片</dt><dd>皮带将单片送向取料位，沿线配置毛刷、超声波除尘机构和堵料检测。吸板靠真空取片，再交给叠片机构。见 IMG_9613–9615。</dd>
+</dl>
+<details><summary>沿皮带看相机和三个叠台的取料位置</summary><figure><button aria-label="放大检测位置图"><img loading="lazy" decoding="async" width="1195" height="450" src="images/3ab3ae93e7958f9f8e52.jpg" alt="极片送片方向与检测位置"></button><figcaption>IMG_9618｜黄色框检查宽度、肩宽和极耳。数字表示这张课件举例时沿皮带的位置序号。</figcaption></figure></details>
+</section>
+<section id="cut"><small>第一课　/　换到侧面看送料</small><h2>切片为什么要先管好一整卷料？</h2>
+<p>叠片时，机械手每次要拿一张有固定轮廓的极片。卷料却是一整条，又薄又容易跑偏。切刀只能在一个位置切开它，因此要先把材料走直、送够长度，再让刀和材料准确相遇。</p>
+<div class="lesson" id="cutDemo"></div>
+<h3>从卷轴到切口，分别由谁负责？</h3>
+<dl><dt>放卷和张力</dt><dd>卷轴释放材料，前面的牵引辊拉着它走。两边配合失衡时，带材会松垂或被拉得过紧。卷径越小，放出相同长度需要转过的角度越大，所以卷轴与牵引辊需要配合调速。</dd>
+<dt>导向与纠偏</dt><dd>导辊让带材改变走向。若整条带材向一侧漂移，要先判断带边偏了多少，再修正方向。沿前进方向送多送少影响片长，横向跑偏影响切口相对边缘的位置。</dd>
+<dt>成形与横切</dt><dd>模切可以用成形刀具裁出极耳、肩部或圆角。横切把长带分成单张。动画只画定长横切，采用停料再下刀的例子。现场刀型、切刀是否跟随带材移动，单靠这段巡拍无法判定。</dd>
+<dt>单片交接</dt><dd>切断后，卷料已经拉不动前面那张片。输送带或吸附机构接手，让薄片平稳通过检查位置，再交给叠片机构。切口若有突出的金属毛刺，后面压紧时有刺伤隔膜的风险。</dd></dl>
+<aside><b>想一想</b>　如果每张片长度都对，放到台面上却歪了，要分别观察离开切刀时的姿态和搬运释放后的姿态。比较两次位置，才能判断偏斜从哪一步开始。</aside>
+<a class="jump" href="#roll">看 00:00 与 00:12 的卷料、辊组 ↓</a></section>
+<section id="z"><small>第二课　/　单片 → 多层极芯</small><h2>Z 叠到底折的是谁？</h2>
+<p><strong>折的是同一条隔膜，极片始终平放。</strong>把膜头铺在台面，放一张负极片，让膜折回来盖住它。再放一张正极片，把膜折向另一边。沿侧面追踪这条膜，会看见连续的 Z 形折返。</p>
+<div class="lesson" id="zDemo"></div>
+<h3>一张极片从皮带到叠片台，经历了什么？</h3>
+<dl><dt>取片</dt><dd>吸板靠近薄片，吸孔附近形成压差，大气压力把薄片压向吸板。吸板托住较大的面积，减少薄片边角下垂。搬运前要知道片是否已经吸住。</dd>
+<dt>纠偏</dt><dd>片可能向左或向右偏、向前或向后偏，也可能转了一个小角度。把这三种偏差分别想成平移、平移和旋转。位置检测提供偏差，纠偏机构或搬运轴据此修正落点。</dd>
+<dt>放片与压持</dt><dd>吸板把片送到目标位置，释放后退出。压爪像临时按住纸角的手指。膜换向会拉动边缘，已有层需要有人压住，同时下一张片还要有地方放。压爪的交替避让解决这两个要求。</dd>
+<dt>折膜和补高</dt><dd>让送膜点与叠台发生相对移动，膜就从一边覆盖到另一边。层数越来越多，顶面越来越高，需要通过台面或取放高度补偿这个变化。动画固定台面，便于看清层数怎样增长。</dd>
+<dt>收尾与移交</dt><dd>达到要求层数后处理膜尾，移交时继续保持整叠位置。前段切的是极片，这里切的是隔膜。若后段工艺还涉及连体极芯分切，处理的又是整个叠好的工件。</dd></dl>
+<h3>叠得齐，具体看哪里？</h3>
+<p>同一种极片的边缘要稳定地落在目标位置，两种极片之间按设计留出覆盖余量，隔膜还要覆盖应隔离的区域。下面拖动一张正极片，观察它向右偏移时，两侧余量怎样变化。</p>
+<div class="lesson" style="padding:18px"><div style="background:#83e0c6;padding:14px 0;margin:8px 0;text-align:center;color:#113444">隔膜范围<div style="background:#80b8f4;margin:4px 12%;padding:10px 0">负极片<div id="offsetPlate" style="background:#ffad84;margin:5px 10%;padding:9px 0">正极片</div></div></div>
+<label>正极片左右偏移　<input id="shift" type="range" min="-18" max="18" value="0" style="width:54%;accent-color:#006866"></label> <button id="center">居中</button><p id="effect"></p><small>俯视原理示意 · 只观察左右边缘，尺寸不代表产品标准</small></div>
+<a class="jump" href="#stack">看 00:42 的膜卷和工作台 ↓</a>　<a class="jump" href="#transfer">看 01:27 的跨台机构 ↓</a></section>
+<section id="heat"><small>第三课　/　松散叠层 → 定型极芯</small><h2>已经叠好了，为什么还要热压？</h2>
+<p>刚叠好的极芯由许多柔软薄层组成。搬运时各层可能滑动，松开压持后也可能回弹。热压让各层在受控温度、压力和时间下贴合。使用可热粘结涂层的隔膜时，热和压力还能促进层间粘结，让整叠更容易保持形状、进入后续装配。</p>
+<div class="lesson" id="heatDemo"></div>
+<h3>读懂压机，先分清三个量</h3>
+<dl><dt>位置</dt><dd>压板往下走了多少，决定它离工件还有多远。接触前即使走了很长的行程，极芯承受的压紧力仍可能很小。</dd><dt>力与压强</dt><dd>接触后继续施力，压板把力传给极芯，下方承台提供支撑。平均压强约等于压紧力除以有效受压面积。同样的总力，如果只有一角先接触，局部受力就可能很集中。</dd><dt>温度和时间</dt><dd>热量从受热面传向内部需要时间。压板达到目标温度时，中心层可能仍在升温。预热帮助工件提前升温，保压保持层间接触。材料特性决定所需工艺窗口。</dd></dl>
+<h3>为什么现场会有那么多层架？</h3><p>单件在压板间停留时，前端仍可能送来下一件。多层位置可以让不同工件在同一段时间内等待或受处理。想象四个空位各放一件，搬运机构要先对准入口高度，再伸入、交接和退出。具体哪一架用于缓存、预热或热压，仍要看对应铭牌和运行状态。</p>
+<aside><b>从结果倒推原因</b>　如果卸压后厚度偏大，先分清测量时有没有按相同条件压住工件，再比较层数、局部褶皱、温度和受力记录。热压可以改善贴合，已经叠歪的片仍会保留偏移。</aside>
+<a class="jump" href="#rack">看 02:12 的多层机构 ↓</a>　<a class="jump" href="#end">看 02:42 的末端搬运 ↓</a></section>
+<section id="quiz"><h2>跟着一张片，检验自己是否看懂</h2>
+<details><summary>切片后有一张极片没被取走，为什么会影响后面？</summary><p>下一次折膜需要对应极性的片已经落位。如果缺了一张仍继续折膜，实际层序就会偏离设计。所以“发出取片命令”“吸住一张片”和“这张片已经放好”需要分别确认。</p></details>
+<details><summary>极片都裁得准，为什么叠出来的边缘还会像台阶？</summary><p>裁切决定单片尺寸，落点还受到纠偏、吸附、释放和折膜牵拉的影响。可以分别比较切完、放下、换向后三个时刻的边缘位置。</p></details>
+<details><summary>为什么热压后发现的隔膜破损，可能要回查切片？</summary><p>若切口已经留下尖锐毛刺，叠片时它会靠近隔膜，随后压合可能让局部更容易受损。要把破损位置与切边或角部对应起来，才有依据追查这条原因。</p></details>
+<details><summary>极芯里的“层”和机架上的“层”有什么区别？</summary><p>前者是同一个极芯内部的薄片与膜，后者是设备上用来放置工件的空间。一个机架层位就可能容纳一整叠极芯。</p></details>
+<p class="ref">通用原理参考文字资料，现场判断只依据本片。<a href="https://patents.google.com/patent/CN109390635A/zh">裁片与 Z 形叠片</a> · <a href="https://patents.google.com/patent/CN223123944U/zh">压爪与切边毛刺</a> · <a href="https://patents.google.com/patent/CN111048820B/zh">隔膜粘结与热压定型</a></p></section>
+<section id="start"><h2>实拍索引｜沿机身走一遍</h2>
+<p>这段巡拍先沿机身向前走，经过多层立架，拍到红光区域和长横梁后折返。后半段能从另一面看到先前出现过的结构。下方按拍摄时间排列，箭头表示镜头移动。</p>
+<div class="map"><a href="#roll">00:00　卷材与辊组 →</a><a href="#stack">00:30　宽台面与膜卷 →</a><a href="#transfer">01:21　跨台机构 →</a><a href="#rack">01:36　多层立架 →</a><a href="#end">02:39　末端横梁 ↩</a><a href="#review">03:06　沿线回看</a></div>
+<aside><b>读图方式</b>　每幅图的黄点对应下方同号部件。点图可放大，点顶部按钮可隐藏标号。画面能帮助辨认结构和相对位置，但这段视频没有连续跟拍一件极芯完成全程。文中的动作推演用来解释机械关系，实际时序仍需运行画面确认。</aside></section><section id="roll"><small>00:00 – 00:27　/　04:06</small><h2>材料怎样沿着辊组走？</h2><p>从带材的边缘看起。开头能看到一条棕色宽带搭在蓝色圆辊上。镜头移到侧面后，能看到带材依次绕过不同高度的辊，路径出现多次折返。</p><div class="pair"><figure><button aria-label="放大 00:00 从正面看带材与辊"><img loading="lazy" decoding="async" width="960" height="1706" src="images/d543261863e6fcc634fe.jpg" alt="从正面看带材与辊"><i class="pin" style="left:55%;top:71%">1</i><i class="pin" style="left:35%;top:62%">2</i><i class="pin" style="left:54%;top:48%">3</i></button><figcaption><time>00:00</time>　<b>从正面看带材与辊</b><div><i>1</i>棕色带材沿画面上下方向展开。</div><div><i>2</i>蓝色辊横跨带宽，辊轴方向与带材长度方向接近垂直。</div><div><i>3</i>上方还有一根横辊，带材向机内延伸。</div></figcaption></figure><figure><button aria-label="放大 00:12 从侧面找绕行点"><img loading="lazy" decoding="async" width="960" height="1706" src="images/c32f5f603dc6f60ecd7d.jpg" alt="从侧面找绕行点"><i class="pin" style="left:44%;top:39%">1</i><i class="pin" style="left:85%;top:43%">2</i><i class="pin" style="left:65%;top:53%">3</i></button><figcaption><time>00:12</time>　<b>从侧面找绕行点</b><div><i>1</i>蓝色端盖是定位辊轴中心的好参照。</div><div><i>2</i>跟着棕色边缘看它怎样绕辊改变方向。</div><div><i>3</i>中部有伸向镜头的圆柱形轴端组件。</div></figcaption></figure></div><aside><b>怎样理解转动</b>　想象沿带材长度方向拉动，带材贴着辊面转弯。圆辊可以随材料转，也可以由驱动机构带动。判断哪根主动，要沿轴端找传动连接。仅看辊的颜色和编号，无法确定收放方向、材料极性或每根辊的作用。</aside><div class="pair"><figure><button aria-label="放大 00:21 带材经过金属导向区域"><img loading="lazy" decoding="async" width="960" height="1706" src="images/47f80d90b932f24f7e64.jpg" alt="带材经过金属导向区域"><i class="pin" style="left:15%;top:52%">1</i><i class="pin" style="left:61%;top:59%">2</i><i class="pin" style="left:64%;top:33%">3</i></button><figcaption><time>00:21</time>　<b>带材经过金属导向区域</b><div><i>1</i>左侧黑色电机样组件靠近辊轴端。</div><div><i>2</i>棕色带材从金属结构旁延伸。</div><div><i>3</i>上方浅色波纹软管通向机内。</div></figcaption></figure><figure><button aria-label="放大 04:06 回程再看另一组辊"><img loading="lazy" decoding="async" width="960" height="1706" src="images/b1ed87310b381bee8957.jpg" alt="回程再看另一组辊"><i class="pin" style="left:43%;top:25%">1</i><i class="pin" style="left:57%;top:32%">2</i><i class="pin" style="left:70%;top:60%">3</i></button><figcaption><time>04:06</time>　<b>回程再看另一组辊</b><div><i>1</i>上下排列的黑色辊，橙色端盖便于辨认轴心。</div><div><i>2</i>浅色带材位于辊组后侧。</div><div><i>3</i>下方可见套在蓝色轴上的浅色卷料。</div></figcaption></figure></div><p>这两幅图适合练习区分卷料、导辊和驱动组件。画面中的带材有松垂和折皱，不能据此还原正常生产时的穿带方式或张力。</p></section><section id="stack"><small>00:30 – 01:12　/　03:33 – 03:51</small><h2>膜卷、台面和上方机构怎样配合？</h2><p>重点看 00:42。把白色卷材、上方辊组、下方台面放在同一张图里，就能理解连续薄膜与平铺工件怎样在有限空间里相遇。</p><div class="pair"><figure><button aria-label="放大 00:42 沿白色薄膜向上找"><img loading="lazy" decoding="async" width="960" height="1706" src="images/10db1cda6306da36b97e.jpg" alt="沿白色薄膜向上找"><i class="pin" style="left:29%;top:45%">1</i><i class="pin" style="left:41%;top:29%">2</i><i class="pin" style="left:67%;top:68%">3</i></button><figcaption><time>00:42</time>　<b>沿白色薄膜向上找</b><div><i>1</i>白色卷材套在水平轴上，右侧可见金属轴端。</div><div><i>2</i>薄膜斜向上延伸到黑色辊组。</div><div><i>3</i>下方是带密集小孔的平面。</div></figcaption></figure><figure><button aria-label="放大 00:57 换一个窗口看相似结构"><img loading="lazy" decoding="async" width="960" height="1706" src="images/a304e77cdf01e8a073da.jpg" alt="换一个窗口看相似结构"><i class="pin" style="left:22%;top:48%">1</i><i class="pin" style="left:33%;top:34%">2</i><i class="pin" style="left:88%;top:48%">3</i></button><figcaption><time>00:57</time>　<b>换一个窗口看相似结构</b><div><i>1</i>此处露出长圆筒，便于看清轴线。</div><div><i>2</i>上方辊间还有松散的白色薄膜。</div><div><i>3</i>黄黑相间的弯曲链条是拖链，给随动管线留出弯曲空间。</div></figcaption></figure></div><p>把两个窗口并排看，能找到相似的辊架、台面和拖链。镜头在两处之间经过机门，无法据此认定同一卷膜在 15 秒内用完。</p><h3>为什么叫 Z 形叠片？</h3><div class="fold" role="img" aria-label="隔膜在左右两端交替折返，将正负极片隔开"><div><span>正极片</span></div><div><span>负极片</span></div><div><span>正极片</span></div><div><span>负极片</span></div></div><p style="text-align:center;font-size:14px">原理剖面示意 · 青绿线代表同一条连续隔膜，层数和尺寸仅供示意</p><p>沿青绿线从左上向右走，到右端折回来，再到左端折回去。每次换向，隔膜就覆盖在上一张极片上，给另一种极片留出下一层。要让边缘叠得齐，已有的层要保持位置，新来的片要对好边，膜的折返位置也要稳定。</p><aside><b>对照实拍</b>　卷材和辊组能解释膜从哪里来。究竟是台面往复、上方送膜机构往复，还是两者配合，要看到它们相对固定机架的连续位移才能判断。视频也没有完整拍到压爪交替和极片落位。</aside><div class="pair"><figure><button aria-label="放大 01:12 看台面侧边的拖链"><img loading="lazy" decoding="async" width="960" height="1706" src="images/535fe7512f0d0b431974.jpg" alt="看台面侧边的拖链"><i class="pin" style="left:49%;top:54%">1</i><i class="pin" style="left:78%;top:66%">2</i><i class="pin" style="left:23%;top:88%">3</i></button><figcaption><time>01:12</time>　<b>看台面侧边的拖链</b><div><i>1</i>一条拖链沿竖向弯回。</div><div><i>2</i>另一条拖链沿水平方向折返。</div><div><i>3</i>下方槽里有松散白色材料。</div></figcaption></figure><figure><button aria-label="放大 03:39 从回程看台面下方"><img loading="lazy" decoding="async" width="960" height="1706" src="images/1af7df68eaa9c8c4f0f3.jpg" alt="从回程看台面下方"><i class="pin" style="left:69%;top:55%">1</i><i class="pin" style="left:48%;top:71%">2</i><i class="pin" style="left:67%;top:85%">3</i></button><figcaption><time>03:39</time>　<b>从回程看台面下方</b><div><i>1</i>深色平面旁是金属边框。</div><div><i>2</i>几根弯管接到台面下部。</div><div><i>3</i>下方有较粗的横向管路。</div></figcaption></figure></div><p>拖链像一截可以反复弯折的管线支架，能提示移动部件的大致行程方向。台面下的大管路可能与吸附或抽风有关。要确认用途，需要看到管路终点，单凭管径和孔面还分不清。</p></section><section id="transfer"><small>01:21 – 01:51</small><h2>一件物料怎样从一处交到下一处？</h2><p>先找固定的白色支架。再看跨在上面的横梁、随动管线和向下伸出的部件。这样可以把支撑结构和可能移动的部件分开。</p><div class="pair"><figure><button aria-label="放大 01:27 跨在台面上方的机构"><img loading="lazy" decoding="async" width="960" height="1706" src="images/9e8c788ef17d0b96e295.jpg" alt="跨在台面上方的机构"><i class="pin" style="left:42%;top:37%">1</i><i class="pin" style="left:65%;top:33%">2</i><i class="pin" style="left:73%;top:50%">3</i></button><figcaption><time>01:27</time>　<b>跨在台面上方的机构</b><div><i>1</i>白色横梁横跨作业区。</div><div><i>2</i>上方黑色拖链在滑动部件附近折回。</div><div><i>3</i>向下伸出的组件靠近下方工作面。</div></figcaption></figure><figure><button aria-label="放大 01:51 带分层横板的立架"><img loading="lazy" decoding="async" width="960" height="1706" src="images/c76b44efb911d9ebe2ff.jpg" alt="带分层横板的立架"><i class="pin" style="left:37%;top:32%">1</i><i class="pin" style="left:59%;top:43%">2</i><i class="pin" style="left:51%;top:83%">3</i></button><figcaption><time>01:51</time>　<b>带分层横板的立架</b><div><i>1</i>白色立架限定了各层的相对位置。</div><div><i>2</i>右侧有多块向外伸出的水平板件。</div><div><i>3</i>底部粗拖链连接管线和可移动组件。</div></figcaption></figure></div><aside><b>在脑中慢放一次交接</b>　先让取件端与工件对齐，再接近并保持工件。离开原支承面后，移到接收位置，让接收端承托，再解除保持、退出。图里能找出横梁和靠近台面的部件，夹紧、吸取或托举的具体方式仍需近景确认。</aside></section><section id="rack"><small>01:54 – 02:24　/　03:06 – 03:15</small><h2>多层立架里，哪两个部件要对上？</h2><p>看 02:12 右手边。绿色组件在不同高度重复出现，每层之间都有水平间隙。左边的横向构件朝着这些间隙伸出。先挑一层看，再把同样的结构向上、向下找。</p><div class="pair"><figure><button aria-label="放大 02:12 对照左右两边的高度"><img loading="lazy" decoding="async" width="960" height="1706" src="images/9fe5d6f38d801dbb1cc2.jpg" alt="对照左右两边的高度"><i class="pin" style="left:78%;top:41%">1</i><i class="pin" style="left:29%;top:51%">2</i><i class="pin" style="left:46%;top:79%">3</i></button><figcaption><time>02:12</time>　<b>对照左右两边的高度</b><div><i>1</i>右侧绿色支座和水平板件组成重复单元。</div><div><i>2</i>左侧有伸向层架的细长横向构件。</div><div><i>3</i>底部是黑色折叠护罩，覆盖下方区域。</div></figcaption></figure><figure><button aria-label="放大 03:12 回程从正面看相对位置"><img loading="lazy" decoding="async" width="960" height="1706" src="images/33d41509533ddd263eaf.jpg" alt="回程从正面看相对位置"><i class="pin" style="left:29%;top:43%">1</i><i class="pin" style="left:76%;top:45%">2</i><i class="pin" style="left:52%;top:73%">3</i></button><figcaption><time>03:12</time>　<b>回程从正面看相对位置</b><div><i>1</i>白色框架内部可见多层开口。</div><div><i>2</i>旁边的绿色组件也按高度排列。</div><div><i>3</i>框架底部有沿水平方向布置的长条基座和线束。</div></figcaption></figure></div><p>如果工件要送入某一层，第一件事是让承托面与入口等高。接着要让出横向进入的空间，送到位后由该层承接，搬运件才有条件退出。若多层一起交接，各层间距也要彼此对应。</p><div class="pair"><figure><button aria-label="放大 01:54 从侧面看层间通道"><img loading="lazy" decoding="async" width="960" height="1706" src="images/0c0d34764344af381865.jpg" alt="从侧面看层间通道"><i class="pin" style="left:39%;top:41%">1</i><i class="pin" style="left:53%;top:45%">2</i><i class="pin" style="left:80%;top:49%">3</i></button><figcaption><time>01:54</time>　<b>从侧面看层间通道</b><div><i>1</i>绿色部件旁有接管和小型执行元件。</div><div><i>2</i>每层向外伸出的板件之间都有空隙。</div><div><i>3</i>对面也有成排的线束和金属结构。</div></figcaption></figure><figure><button aria-label="放大 02:21 另一座立架的侧面"><img loading="lazy" decoding="async" width="960" height="1706" src="images/d1b9df922f23f1a2f002.jpg" alt="另一座立架的侧面"><i class="pin" style="left:50%;top:21%">1</i><i class="pin" style="left:28%;top:45%">2</i><i class="pin" style="left:48%;top:74%">3</i></button><figcaption><time>02:21</time>　<b>另一座立架的侧面</b><div><i>1</i>上部拖链连着线束。</div><div><i>2</i>水平板件逐层排列，层间可见开口。</div><div><i>3</i>底部有多组接管元件和指示灯。</div></figcaption></figure></div><aside><b>理解预热和热压时要分清的动作</b>　送料解决“进哪一层”，夹持解决“如何保持位置”，压合解决“如何对工件施力”。加热还涉及热源和温度反馈。镜头能看清多层布置，缺少清楚的铭牌、温度显示和连续压合动作，因此这里保留各立架的具体工位归属。</aside></section><section id="end"><small>02:39 – 03:00</small><h2>末端横梁怎样够到两个台面？</h2><p>这段最容易看懂。02:39 先找红光区域旁的竖直组件，02:42 镜头向右移，能看到长横梁和另一块小台面。02:51 再从侧面看悬在台面上方的末端。</p><div class="pair"><figure><button aria-label="放大 02:39 红光区旁的竖直组件"><img loading="lazy" decoding="async" width="960" height="1706" src="images/0d7941f42bf3702fda8b.jpg" alt="红光区旁的竖直组件"><i class="pin" style="left:33%;top:49%">1</i><i class="pin" style="left:82%;top:39%">2</i><i class="pin" style="left:82%;top:48%">3</i></button><figcaption><time>02:39</time>　<b>红光区旁的竖直组件</b><div><i>1</i>红光覆盖的台面，下面有长条轨道。</div><div><i>2</i>竖直组件连着弯曲拖链。</div><div><i>3</i>最下方有短小的指状部件。</div></figcaption></figure><figure><button aria-label="放大 02:42 同一段横梁的右端"><img loading="lazy" decoding="async" width="960" height="1706" src="images/8cacb312222b45ba18de.jpg" alt="同一段横梁的右端"><i class="pin" style="left:33%;top:40%">1</i><i class="pin" style="left:58%;top:45%">2</i><i class="pin" style="left:72%;top:54%">3</i></button><figcaption><time>02:42</time>　<b>同一段横梁的右端</b><div><i>1</i>沿长横梁观察横向可达范围。</div><div><i>2</i>竖直头下端接近台面高度。</div><div><i>3</i>右侧有独立支撑的小平台。</div></figcaption></figure></div><div class="pair"><figure><button aria-label="放大 02:51 从侧面看末端与平台"><img loading="lazy" decoding="async" width="960" height="1706" src="images/dddcd91d250bab4370e0.jpg" alt="从侧面看末端与平台"><i class="pin" style="left:49%;top:34%">1</i><i class="pin" style="left:42%;top:48%">2</i><i class="pin" style="left:54%;top:72%">3</i></button><figcaption><time>02:51</time>　<b>从侧面看末端与平台</b><div><i>1</i>上方横向梁架提供支撑。</div><div><i>2</i>下垂的末端组件位于平台后上方。</div><div><i>3</i>前方平板边角立着圆柱。</div></figcaption></figure><figure><button aria-label="放大 03:51 回看另一处靠近台面的头部"><img loading="lazy" decoding="async" width="960" height="1706" src="images/c71c724a2fd7b5623ce4.jpg" alt="回看另一处靠近台面的头部"><i class="pin" style="left:69%;top:51%">1</i><i class="pin" style="left:63%;top:61%">2</i><i class="pin" style="left:47%;top:72%">3</i></button><figcaption><time>03:51</time>　<b>回看另一处靠近台面的头部</b><div><i>1</i>环形线束连接上方组件。</div><div><i>2</i>头部下沿靠近深色平面。</div><div><i>3</i>台面边界可用来判断相对位置。</div></figcaption></figure></div><aside><b>想象两个方向的运动</b>　横移把头送到目标上方，升降改变头与台面的距离。若要跨过台边立柱，工件底面就需要足够的净空。视频中镜头本身一直移动，两个拍摄角度之间的变化不足以证明机械头完成了一次取放。红光的具体检测用途也未能确认。</aside></section><section id="review"><small>03:06 – 04:07</small><h2>回看时，用固定参照物判断谁在动</h2><p>从 03:06 的白色立架看起，03:12 能同时看到立架与绿色分层单元。03:33 镜头回到蓝光区域，03:39 能看清台面下方管路，04:06 又看到辊和卷材。用这些形状定位，比单靠前后时间推断工序更可靠。</p><figure class="wide"><button aria-label="放大整机屏幕"><img loading="lazy" decoding="async" alt="本片约两分钟处的现场触屏" width="905" height="750" src="images/0ac538fcab705b4852ff.jpg"></button><figcaption><time>01:59.8</time>　视频中短暂拍到的触屏局部。能看见长条布局和重复单元，工位小字有运动模糊，图解按可见结构命名。</figcaption></figure><details><summary>看到一条弯回来的黑黄链条，它在运什么？</summary><p>先看链节之间有没有线缆。01:12 的两条拖链用于保护随动管线。要找物料，应看工作台、卷轴和末端接触面。</p></details><details><summary>怎样判断是机械头移动，还是拍摄者在走？</summary><p>选取同画面中的立柱或横梁端头作基准。如果机械头相对基准的位置改变，再结合拖链弯曲位置变化，才有依据判断这根轴在动。</p></details><details><summary>看到四层结构，能否推出产品要依次走四层？</summary><p>层数说明空间上有多个位置。并行处理、分层缓存和依次加工都可能采用分层结构。需要跟踪同一件物料的进入和离开才能判断。</p></details><details><summary>下一次提问怎样指到具体零件？</summary><p>直接用时间和黄点编号，例如“02:12 的②和①之间怎么交接？”或“00:42 的②是怎样限制膜位置的？”</p></details></section><footer>现场走读视频为 IMG_9819.MOV，时长约 4 分 07 秒。图中标号用于定位。运动分析依据画面中的机械布局，原理图为教学示意。</footer></main><dialog><div></div><button>关闭 ×</button></dialog>
+<script>
+const viewer=document.querySelector("dialog");
+document.querySelectorAll("figure button").forEach(btn=>btn.onclick=()=>{
+ viewer.querySelector("div").innerHTML=btn.innerHTML;
+ viewer.querySelectorAll("img").forEach(i=>i.loading="eager");viewer.showModal();viewer.scrollTop=0;
+});
+viewer.onclick=()=>viewer.close();
+document.querySelector("#toggle").onclick=function(){
+ this.textContent=document.body.classList.toggle("off")?"显示标号":"隐藏标号";
+};
+</script><script>const positive='#ffac7c',negative='#80bbff',film='#62e6bc',steel='#b7cdd5',ink='#102f3b';
+const clamp=x=>Math.min(1,Math.max(0,x));
+function smooth(x){
+ const t=clamp(x);
+ return t*t*(3-2*t);
+}
+function stage(canvas){
+ const c=canvas.getContext('2d');
+ c.setTransform(2,0,0,2,0,0);
+ function block(x,y,w,h,color,r=4){
+  c.fillStyle=color;c.beginPath();c.roundRect(x,y,w,h,r);c.fill();
+ }
+ function path(points,color=steel,width=3){
+  c.beginPath();c.strokeStyle=color;c.lineWidth=width;c.lineJoin='round';
+  points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.stroke();
+ }
+ function label(str,x,y,color='white',size=21){
+  c.textAlign='center';c.textBaseline='middle';c.font='600 '+size+'px system-ui';c.fillStyle=color;c.fillText(str,x,y);
+ }
+ function wheel(x,y,r,a){
+  for(const [radius,color] of [[r,steel],[r-5,'#436476'],[r*.27,ink]]){
+   c.fillStyle=color;c.beginPath();c.arc(x,y,radius,0,Math.PI*2);c.fill();
+  }
+  path([[x,y],[x+r*.85*Math.cos(a),y+r*.85*Math.sin(a)]],'white',4);
+ }
+ function cut(t){
+  const feed=smooth(t-1),pass=smooth(t-3),blade=smooth(t-2)-smooth((t-3)*3);
+  const length=175*feed;
+  block(181,230,485,26,'#436476');
+  wheel(97,161,65,feed*2.7+smooth(t)*.4);
+  path([[97,96],[178,96],[245,207],[370,207]],positive,10);
+  wheel(172,123,23,feed*7);wheel(258,178,24,-feed*7);wheel(258,235,23,feed*7);
+  const start=370+pass*112;
+  block(start,202,length,10,positive,1);
+  block(350,67+blade*115,40,22,steel);
+  path([[368,88+blade*115],[368,105+blade*115]],'#ffe29d',7);
+  block(354,214,30,19,steel);
+  label('极卷',97,268);label('牵引辊',249,284);label('切刀',370,40);
+  label('单张极片',562,161,positive);
+  path([[375,280],[375,293],[550,293],[550,280]],'#f6cf7e',2);
+  label('送料长度',463,320,'#f6cf7e',19);
+  label(t>=3?'已切开':t>=2?'定长到位':'送料方向 →',560,67,'#b8d6e1');
+ }
+ function stack(t){
+  block(143,295,434,23,steel);
+  label('叠片台',360,335);
+  label('负极片 −',91,35,negative);label('正极片 ＋',622,35,positive);
+  label('连续隔膜',360,33,film);
+  const edge=clamp(t);
+  path([[187,290],[187+346*smooth(edge),290]],film,5);
+  let x=187+346*smooth(edge),y=290;
+  for(let i=0;i<4;i++){
+   const start=1+i*2,side=i%2,top=290-36*i;
+   if(t<=start)break;
+   const p=t-start,slide=smooth(p*2),drop=smooth((p-.5)*2);
+   const center=360+(side?1:-1)*315*(1-slide);
+   const w=side?278:302;
+   const py=99+(top-31-99)*drop;
+   block(center-w/2,py,w,26,side?positive:negative);
+   label(side?'正极 ＋':'负极 −',center,py+13,ink,18);
+   if(p<1.25){
+    const lift=65*smooth((p-1)*4);
+    block(center-76,py-19-lift,152,17,steel);
+    if(p>.35&&p<.9)label('吸板',center,py-37,'white',17);
+   }
+   const wrap=clamp(p-1),from=side?187:533;
+   y=top-36*smooth(wrap*3);
+   x=from+(side?346:-346)*smooth((wrap-.33)/.67);
+   path([[from,top],[from,y],[x,y]],film,5);
+  }
+  if(t<9){
+   path([[x,y],[x,72]],film,3);
+   wheel(x,74,13,t*4);
+  }
+ }
+ function press(t){
+  const enter=smooth(t),close=smooth(t-1),force=smooth(t-2),release=smooth(t-4);
+  const height=104-29*force+5*release;
+  const top=279-height;
+  const gap=82*(1-close+release);
+  const cx=140+220*enter;
+  const plateY=top-gap-35;
+  block(30,280,652,25,'#476877');
+  block(180,280,360,25,steel);
+  block(335,0,50,plateY+5,steel);
+  block(180,plateY,360,35,'#ffcc78');
+  label('加热压板',360,plateY+17,ink,19);
+  for(let i=0;i<6;i++){
+   const y=top+i*height/6;
+   block(cx-124,y+2,248,9,i%2?positive:negative,1);
+   path([[cx-132,y],[cx+132,y]],film,2);
+  }
+  label('下承台',360,330);
+  if(t>=2&&t<4.03){
+   for(const x of [241,480]){
+    path([[x,plateY-50],[x,plateY-10],[x-8,plateY-21],[x,plateY-10],[x+8,plateY-21]],'#ffcd7f',4);
+   }
+  }
+  label('压紧力',89,43);label('保压进度',619,43);
+  block(33,69,112,12,'#557380');block(563,69,112,12,'#557380');
+  block(33,69,112*(force-release),12,'#ffcd7f');
+  block(563,69,112*clamp(t-3),12,film);
+  label(t<1?'入位':t<2?'接近':t<3?'受力':t<4?'保持':'卸压',621,142,'#f6cf7e');
+ }
+  function tape(t){
+  const locate=smooth(t),join=smooth(t-1),travel=smooth(t-2),fix=smooth(t-3);
+  const blue='#3389ff',gold='#ffd064',white='#fff';
+  label('放卷端 · 新旧料带',177,31);
+  label('叠片后 · 整叠极芯',539,31);
+  path([[356,17],[356,341]],'#44646f',2);
+  if(t<=1){
+   wheel(178,188,89,locate*1.9);
+   c.save();c.translate(178,188);c.rotate((locate-1)*1.9);
+   block(-17,-94,34,19,blue,2);c.restore();
+   block(148,58,60,22,steel);
+   path([[178,80],[178,94]],locate>.94?film:gold,4);
+   label('色标传感器',78,69,steel,17);
+   label(locate>.94?'找到蓝胶位置':'转动新卷找蓝胶',178,319,film,19);
+  }else{
+   const x=131+travel*135;
+   const space=33*(1-smooth(join*2));
+   block(16,148,x-16-space,87,'#9b7e66');
+   block(x+space,148,323-x-space,87,'#687f8f');
+   block(x-16,56+92*smooth(2*join-1),32,87,blue,1);
+   label('新带',64,193,white,18);label('旧带',302,193,white,18);
+   block(243,75,46,24,steel);
+   path([[266,100],[266,145]],travel>.9?film:gold,4);
+   label('接头检测',266,59,steel,17);
+   label(travel>.9?'检测到接头':'对齐 → 跨缝贴胶',178,318,film,19);
+  }
+  block(515,60,48,35,steel);
+  block(515,267,48,33,'#edac74');
+  for(let i=4;i>=0;i--)block(451+i*2,86+i*3,176,184,i?'#899fab':'#ecf1ef',2);
+  label('极芯',539,174,ink,23);
+  for(let j=0;j<3;j++){
+   const p=smooth(fix*3-j);
+   for(const side of [-1,1]){
+    const x=539+side*(79+44*(1-p));
+    block(x-14,103+j*61,28,24,blue,2);
+   }
+  }
+  label('短胶分段固定两侧',539,319,film,19);
+ }
+return {cut,stack,press,tape,clear:()=>c.clearRect(0,0,720,360)};
+}
+function lesson(id,mode,steps){
+ const host=document.getElementById(id);
+ host.innerHTML='<canvas width="1440" height="720" role="img" aria-label="'+steps.map(s=>s[0]).join('、')+'"></canvas><div class="controls"><button class="play">播放</button><button class="prev">上一步</button><button class="next">下一步</button><button class="reset">重头看</button><input type="range" min="0" step="0.001" max="'+steps.length+'" value="0" aria-label="动画进度"><select aria-label="播放速度"><option value=".5">慢速</option><option value="1" selected>正常</option></select></div><div class="tabs"></div><div class="read"><b></b><p></p></div>';
+ const get=s=>host.querySelector(s),view=stage(get('canvas'));
+ let t=0,running=false,last=0,frame=0,selected=-1;
+ const tabs=steps.map(([name],i)=>{
+  const b=document.createElement('button');b.textContent=name;get('.tabs').append(b);
+  b.onclick=()=>seek(i+1);return b;
+ });
+ function draw(){
+  view.clear();view[mode](t);get('input').value=t;
+  const i=Math.max(0,Math.ceil(t)-1);
+  if(selected!==i){
+   selected=i;tabs.forEach((b,j)=>b.classList.toggle('active',j===i));
+   get('.read b').textContent=(i+1)+' / '+steps.length+'　'+steps[i][0];
+   get('.read p').textContent=steps[i][1];
+  }
+  get('.play').textContent=running?'暂停':t===steps.length?'重播':'播放';
+ }
+ function seek(value){
+  running=false;cancelAnimationFrame(frame);t=Math.max(0,Math.min(steps.length,value));draw();
+ }
+ function tick(now){
+  t=Math.min(steps.length,t+Math.min(80,now-last)*Number(get('select').value)/2450);
+  last=now;running=t<steps.length;draw();if(running)frame=requestAnimationFrame(tick);
+ }
+ get('.play').onclick=()=>{
+  if(running)return seek(t);
+  document.querySelectorAll('.lesson .play').forEach(b=>{if(b.textContent==='暂停')b.click()});
+  if(t===steps.length)t=0;
+  running=true;last=performance.now();draw();frame=requestAnimationFrame(tick);
+ };
+ get('.prev').onclick=()=>seek(Math.ceil(t)-1);
+ get('.next').onclick=()=>seek(Math.floor(t)+1);
+ get('.reset').onclick=()=>seek(0);
+ get('input').oninput=e=>seek(Number(e.target.value));draw();
+}
+lesson('blueDemo','tape',[
+ ['找到新卷','左边是卷的侧面。新卷转动，色标传感器识别蓝胶的位置。右边展示的是另一道工序中的整叠极芯。'],
+ ['接起两段','左边切换到俯视。新带头与旧带尾对齐，胶带跨过接缝，让两段料带连在一起。'],
+ ['识别接头','接头跟着带材向右移动。经过检测位置时，设备得到接头到达的信号。'],
+ ['固定极芯','看右边。短胶贴到极芯两条长边，帮助固定各层。上下伸出的铝箔、铜箔是极耳，后续负责电连接。']
+]);
+lesson('cutDemo','cut',[
+ ['放卷','侧视图。橙线代表一条极片带。先认出卷轴、改变方向的导辊和上下成对的牵引辊。动画用正极带举例，负极带也需要制成单片。'],
+ ['定长送料','牵引辊反向旋转，接触带材的两处表面都朝右走。看切刀右侧伸出的长度，这一段将成为一张片。'],
+ ['横切','送料暂停，上刀落到切线位置，与下刀配合将薄带切断。前段单片与后方卷料在这一刻分开。'],
+ ['单片送出','切刀退回，右侧输送面把新切的片带走。留意切线处出现的间隔，再往后就可以单独拿取这张片。']
+]);
+lesson('zDemo','stack',[
+ ['铺底膜','绿色线是同一条隔膜的侧面。它先铺过空台面，右侧向上延伸的部分连接后续供膜。图中省略压爪和膜尾切刀。'],
+ ['放负极','左侧吸板带入一张负极片，先横移对齐，再下降。极片落在底膜上，右侧留出隔膜折弯的位置。'],
+ ['向左折','吸板退出，送膜点相对叠台由右向左移动，隔膜在右边折回，盖住蓝色负极片。'],
+ ['放正极','橙色正极片从右侧放下。观察橙色与蓝色之间的绿线，它让两张极片隔开。'],
+ ['向右折','这次折边在左侧。供膜点回到右边，台面上又多了一层隔膜，下一张可以放负极片。'],
+ ['再放负极','第二张负极片放在新铺的膜上。看两张蓝色极片的边缘是否对齐。'],
+ ['再向左折','膜从右向左覆盖第二张负极片，右边又多了一个折弯。'],
+ ['再放正极','第二张正极片落下。四张极片之间有三段隔膜，仔细看它们在边缘连在一起。'],
+ ['覆盖顶层','最后一折盖住顶层。沿绿线从下往上追，能看到连续折返。四片仅作演示，实际层数和收尾方式取决于产品。']
+]);
+lesson('heatDemo','press',[
+ ['整叠入位','把已经叠好的极芯放到承台上，让需要压合的区域落在压板范围内。图中省略了搬运夹具。'],
+ ['压板接近','看压板与极芯之间的空隙逐渐缩小。压板移动了，压紧力条仍为空，直到压板接触顶面。'],
+ ['建立压力','接触后逐步加载。层间空隙缩小，整叠变薄。为了看清动作，动画夸大了厚度变化。'],
+ ['保温保压','维持接触，给热量传入内部和层间贴合留出时间。图上的条表示相对进度，实际设备还要观察温度与载荷反馈。'],
+ ['卸压检查','压板抬起，工件可能有少量回弹。比较同一测量条件下的厚度和外观，才能判断定型效果。']
+]);
+const shift=document.querySelector('#shift');
+shift.oninput=()=>{
+ const n=Number(shift.value);
+ document.querySelector('#offsetPlate').style.transform='translateX('+n*1.25+'%)';
+ const direction=n>0?'右':'左';
+ document.querySelector('#effect').textContent=n===0?'两边余量相等。拖动滑块，让正极片向一侧移动。':direction+'侧'+(Math.abs(n)<10?'的余量正在缩小。':Math.abs(n)===10?'两片边缘重合，余量为零。':'正极片已经超出负极片边缘。')+'片宽一直没变，改变的是落点。';
+};
+document.querySelector('#center').onclick=()=>{shift.value=0;shift.oninput()};shift.oninput();
+</script><style>
+html{scroll-padding-top:5px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-wrap:anywhere}
+button,a,select,input,summary{touch-action:manipulation}
+.mobbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:16px}
+.mobbar a,.mobbar button,.mobbar label{display:inline-flex;align-items:center;justify-content:center;background:#24515a;color:#fff;border:1px solid #ffffff45;border-radius:9px;padding:8px 12px;font:500 14px/1.5 system-ui;min-height:44px}
+.mobbar input{accent-color:#4ecfbb;width:18px;height:18px}
+#guideMenu{max-height:82dvh;width:min(92vw,540px);border:0;border-radius:18px;background:#f5f4ee;padding:16px;color:#11353c;overscroll-behavior:contain}
+#guideMenu article{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#guideMenu a{display:flex;justify-content:center;align-items:center;background:white;min-height:48px;border-radius:8px}
+#guideMenu .dismiss{position:static;margin-bottom:10px;min-height:44px;width:100%}
+#studyDir{position:sticky;left:0;background:#10333c;z-index:2;box-shadow:0 0 0 6px white;min-height:42px}
+nav>div{scrollbar-width:none;overscroll-behavior-x:contain}
+nav>div::-webkit-scrollbar{display:none}
+nav a{display:flex;align-items:center;min-height:44px}
+nav a.current{box-shadow:inset 0 -3px #0a857d}
+.graphBox{width:100%;overflow:auto;overscroll-behavior-x:contain}
+.graphBox.enlarge canvas,.graphBox.enlarge svg#zMotion{width:max(680px,100%)!important;max-width:none!important}
+body .zoomRow{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#193e4a;color:#d3e7ec;padding:4px 10px;font-size:13px}
+body .zoomRow button,#atlas .zoomRow button,#ten .zoomRow button{min-height:42px;padding:5px 12px;border:1px solid #74929d;background:#254d5a;color:white;font:600 14px system-ui;border-radius:8px}
+@media(min-width:800px){body .zoomRow{display:none}}
+@media(max-width:799px){.mobbar{display:grid;grid-template-columns:1fr 1fr}.mobbar a:first-child:nth-last-child(odd){grid-column:1/-1}.mobbar a,.mobbar label,.mobbar button{padding:7px 4px}main>nav{display:flex;overflow:auto;white-space:nowrap}main>nav a{flex:none}body>header:has(>h1){padding:24px 16px}
+header{padding:24px 0 22px}header>div,nav>div,main{padding-inline:max(14px,env(safe-area-inset-left))}header h1{font-size:26px}header p{font-size:15px}
+nav>div{gap:16px;height:56px}nav button,nav a{font-size:14px}
+body{font-size:16px;line-height:1.68}h2{font-size:23px;line-height:1.4}h3{font-size:19px;line-height:1.5}
+section{padding:22px 0;scroll-margin-top:58px}section small{font-size:13px;letter-spacing:.4px}
+.pair,.grid3,dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}dd{padding-top:3px}
+#atlas .box,#ten .question{padding:12px}#atlas .map button{min-height:48px;line-height:1.3}#atlas .stat{font-size:15px}
+#atlas button:not(figure button),#ten button,#ten select,#atlas select,#atlas input:not([type=checkbox]),.controls button,.controls select,.tabs button,summary,.jump{min-height:44px}
+#atlas input:not([type=checkbox]),#atlas select,#atlas textarea,#ten select,.controls select,select{font-size:16px}#atlas .entry span{flex-basis:100%}
+#atlas .entry label,#atlas .flex label{display:flex;align-items:center;min-height:44px}
+#atlas .entry{gap:5px;font-size:14px}#atlas .entry label input{margin:0 3px 0 0}
+#atlas .dark,.lesson,#ten .frame{margin-inline:-8px}
+#ten .pad{padding-inline:10px}#ten .row,#atlas .flex,.tabs,.controls{gap:6px}#ten .row button,.controls button,.tabs button{flex:auto;padding-inline:8px}
+#ten .row input,.controls input{flex:1 0 100%;min-width:0;order:8;height:34px;margin:0}
+#ten .phases button{flex:1 1 45%}#units{grid-template-columns:1fr 1fr}#ten #transcript,.read{min-height:0}
+.controls,.tabs,.read{padding:10px}.tabs{padding-bottom:0}.read b{font-size:17px}
+figure button{touch-action:manipulation}dialog:not(#guideMenu){max-width:100vw;max-height:95dvh;overscroll-behavior:contain}dialog:not(#guideMenu) div{width:100vw}dialog:not(#guideMenu) button{min-height:44px}dialog:not(#guideMenu) img{touch-action:pinch-zoom pan-x pan-y}
+.table{overflow:visible} .table table,.table tbody,.table tr,.table td{display:block;width:100%;min-width:0}.table thead{display:none}.table tr{padding:8px;margin:12px 0;background:white;border-radius:10px}.table td{padding:8px;border:0;white-space:normal}.table td:first-child{font-size:17px;color:#076961;font-weight:700}.table td[data-head]::before{display:block;content:attr(data-head);color:#557073;font-size:13px;font-weight:bold}
+footer{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+}
+</style>
+<script>
+(()=>{
+const el=(tag,txt,cls)=>{const x=document.createElement(tag);x.textContent=txt||'';x.className=cls||'';return x};
+const bar=el('div','','mobbar');(document.querySelector('header>div')||document.querySelector('header')).append(bar);
+const addLink=(host,url,title)=>{let a=el('a',title);a.href=url;host.append(a);return a};
+const mainPage=!!document.querySelector('#atlas'),online=location.protocol!=='file:';
+if(mainPage){
+ const nav=document.querySelector('nav>div'),links=[...nav.querySelectorAll('a')],menu=el('dialog'),grid=el('article'),dir=el('button','目录 ▾'),dismiss=el('button','关闭目录','dismiss');
+ dir.id='studyDir';nav.prepend(dir);menu.id='guideMenu';menu.append(dismiss,grid);document.body.append(menu);
+ dir.onclick=()=>menu.showModal();dismiss.onclick=()=>menu.close();
+ for(const a of links)addLink(grid,a.hash,a.textContent).onclick=()=>menu.close();
+ addLink(grid,'#review','回看方法').onclick=()=>menu.close();
+ addLink(grid,'#fieldList','现场考核').onclick=()=>menu.close();
+ const readId='z-study-position';
+ let prior='';try{prior=localStorage.getItem(readId)}catch{}
+ if(links.some(a=>a.hash===prior))addLink(bar,prior,'继续 · '+links.find(a=>a.hash===prior).textContent);
+ addLink(bar,'#ten','十项动画');addLink(bar,'#atlas','认机训练');
+ const sections=links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean).sort((a,b)=>a.offsetTop-b.offsetTop);
+ let active=null;
+ document.addEventListener('scroll',()=>{
+ const now=sections.filter(s=>s.getBoundingClientRect().top<=115).pop();
+ if(!now||now===active)return;active=now;
+ for(const a of links)a.classList.toggle('current',a.hash==='#'+now.id);
+ try{localStorage.setItem(readId,'#'+now.id)}catch{}
+ },{passive:true});
+ for(const graph of document.querySelectorAll('canvas,#zMotion')){
+ const wrap=el('div','','graphBox'),row=el('div','','zoomRow'),btn=el('button','放大动画'),tip=el('span','小屏可放大看细节');
+ graph.before(row,wrap);wrap.append(graph);row.append(tip,btn);
+ btn.onclick=()=>{const zoom=wrap.classList.toggle('enlarge');btn.textContent=zoom?'适应屏幕':'放大动画';tip.textContent=zoom?'左右滑动查看机构':'小屏可放大看细节';wrap.scrollLeft=(wrap.scrollWidth-wrap.clientWidth)/2}
+ }
+}else{
+ addLink(bar,online?'./#atlas':'IMG_9819_叠片机现场机构图解.html#atlas','返回整机学习');
+ for(const table of document.querySelectorAll('table')){
+ const names=[...table.querySelectorAll('th')].map(x=>x.textContent);
+ for(const tr of table.querySelectorAll('tr'))[...tr.querySelectorAll('td')].forEach((td,i)=>{if(i&&names[i])td.dataset.head=names[i]})
+ }
+}
+})();
+</script>
+</body></html>
