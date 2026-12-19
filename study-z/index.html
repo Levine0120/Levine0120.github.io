@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><script>
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><link rel="manifest" href="./app.webmanifest"><meta name="apple-mobile-web-app-title" content="叠片学习"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><script>
 try{localStorage.removeItem('studyAccess');sessionStorage.removeItem('studyAccess')}catch{}
 if(location.hash.startsWith('#k='))history.replaceState(null,'',location.pathname);
 if(location.search==='?notes')location.replace('notes.html');
@@ -58,7 +58,67 @@ canvas{display:block;width:100%;background:#102f3b}
 dl{display:grid;grid-template-columns:145px 1fr;margin:18px 0}dt,dd{margin:0;border-bottom:1px solid #cedad7;padding:12px 4px}dt{font-weight:bold;color:#06625d}h3{margin-bottom:6px}.ref{font-size:14px;color:#486366}.jump{display:inline-block;padding:7px 13px;background:#d6e8e6;border-radius:6px;margin:4px 0}.dot{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:6px}nav>div{gap:16px}section{scroll-margin-top:56px}header p{max-width:760px}.legend{font-size:15px;display:flex;gap:20px;flex-wrap:wrap}
 @media(max-width:650px){.grid3{grid-template-columns:1fr}dl{grid-template-columns:1fr}dt{border:none;padding-bottom:0}dd{padding-top:4px}.controls input{flex-basis:100%;order:6}.controls button,.controls select,.tabs button{font-size:14px;padding:6px 8px}.read{min-height:170px}.legend{gap:10px}}
 </style>
-<header><div><small>IMG_9819.MOV　 /　现场入门课</small><h1>从一卷极片到一叠极芯</h1><p>切片决定每一张的形状，叠片决定每一层的位置，热压让整叠保持形状。跟着一张极片，看看它在每道工序里发生了什么变化。</p></div></header>
+<header><div><small>IMG_9819.MOV　 /　现场入门课</small><h1>从一卷极片到一叠极芯</h1><p>切片决定每一张的形状，叠片决定每一层的位置，热压让整叠保持形状。跟着一张极片，看看它在每道工序里发生了什么变化。</p><div style="padding-top:14px">
+<button id="savePack" style="padding:10px 16px;background:#ffce70;border:0;border-radius:9px;color:#163640;font:bold 16px system-ui;min-height:44px">保存到本机</button>
+<label style="font-size:14px;display:inline-block;padding:10px 4px"><input type="checkbox" id="saveHD"> 同时保存高清原图</label>
+<progress hidden id="saveBar" style="width:100%;accent-color:#62e6bc"></progress>
+<div id="saveInfo" role="status" style="font-size:14px;margin-top:5px;color:#c9e8df">约 2.8 MB，含动画、笔记及 61 张手机图</div>
+<button id="delPack" hidden style="color:white;background:none;border:none;text-decoration:underline;padding:10px 0">移除离线资料</button>
+</div>
+<script>
+(()=>{
+const q=id=>document.getElementById(id),button=q('savePack'),hd=q('saveHD'),info=q('saveInfo'),bar=q('saveBar'),remove=q('delPack');
+const key='study-z-offline-1',base=new URL('./',location.href),imgs=["006a90fd840870f23e44", "0ac538fcab705b4852ff", "0c0d1994274c3eee92cc", "0c0d34764344af381865", "0d7941f42bf3702fda8b", "1095c2e258406e7035ff", "10db1cda6306da36b97e", "110397f97b94451a5380", "142320b60e0f111e6eb8", "1af7df68eaa9c8c4f0f3", "1b701dadef03549c4157", "1d8dc38b09280dfe74a7", "1f0d41462bf7889d0ab9", "217a4c0dc907be155dbb", "239f7184f2325c897a60", "2cd462ddb40ab9b007fe", "33d41509533ddd263eaf", "3ab3ae93e7958f9f8e52", "3eaa8436ed03271fc930", "47f80d90b932f24f7e64", "49d2faf784a80ebf1832", "52a48bcc097962e9f515", "535fe7512f0d0b431974", "53c803effa70b9b910c8", "5f876fddf3498fc8f42a", "5fa988c5728e17a85172", "6b273652abadd6e59148", "6b93e5d4befdeab89094", "6c8492b60b1030bfb81e", "79acf4768963ea9dcaf1", "7ba557c2d76eeb0eb7e3", "81bc0f6d0aea95390bd6", "82aec9f11f87a3d00210", "8cacb312222b45ba18de", "8fadd6440f713cdac860", "9d800da090fdf6cd64d6", "9dec70fdb8a6da3c855b", "9e8c788ef17d0b96e295", "9f62fb0a2f94143246cd", "9f7e844d16f75ada84f1", "9fe5d6f38d801dbb1cc2", "a304e77cdf01e8a073da", "a3a830080479a04ad25c", "acc320a210d8e5ebfa91", "b1ed87310b381bee8957", "b21621119597882ac14c", "bca3d749eae982129018", "c08008cdaf195eeb3d72", "c32f5f603dc6f60ecd7d", "c4afa6f54a36ec78a7da", "c71c724a2fd7b5623ce4", "c76b44efb911d9ebe2ff", "d1b9df922f23f1a2f002", "d1bca752e20e1e124b2a", "d44a880d2069f77ae24d", "d543261863e6fcc634fe", "d764456fb37dd909f76d", "dd952b4cd4e9c43462c2", "dddcd91d250bab4370e0", "f211d2ec99b4000bdd52", "fd7b3d881bda77f5a4fa"];
+const mobile=['','notes.html','app.webmanifest',...imgs.map(n=>'mobile/'+n+'.webp')],full=[...mobile,...imgs.map(n=>'images/'+n+'.jpg')];
+let busy=false,have=new Set();
+if(!navigator.serviceWorker||!window.caches){info.textContent='请用 Safari 普通窗口打开。';button.disabled=true;return}
+async function ready(){
+ await navigator.serviceWorker.register('./sw.js',{scope:'./'});
+ await navigator.serviceWorker.ready
+}
+async function list(){
+ const keys=await (await caches.open(key)).keys();
+ have=new Set(keys.map(k=>k.url.slice(base.href.length)));remove.hidden=!have.size
+}
+function display(){
+ if(busy)return;
+ const wanted=hd.checked?full:mobile,n=wanted.filter(f=>have.has(f)).length,complete=n===wanted.length;
+ info.textContent=complete?'已保存，可离线学习 · '+(hd.checked?'包含高清原图':'含动画、笔记和 61 张手机图'):n?'已保存 '+n+' / '+wanted.length+' 项，点继续补齐。':(hd.checked?'约 15.3 MB，包含高清原图':'约 2.8 MB，含动画、笔记及 61 张手机图');
+ button.textContent=complete?'更新离线资料':n?'继续保存':'保存到本机';bar.hidden=true
+}
+hd.onchange=display;
+remove.onclick=async()=>{if(!busy&&confirm('移除离线资料？学习记录会保留。')){await caches.delete(key);await list();display()}};
+button.onclick=async()=>{
+ if(busy)return;busy=true;button.disabled=hd.disabled=remove.disabled=true;
+ info.textContent='正在准备，保存期间请保持页面打开。';
+ try{
+ navigator.storage?.persist?.().catch(()=>{});
+ await Promise.race([ready(),new Promise((_,reject)=>setTimeout(reject,20000))]);
+ const cache=await caches.open(key),wanted=hd.checked?full:mobile;
+ await list();
+ const update=wanted.every(f=>have.has(f));
+ const queue=wanted.filter(f=>!have.has(f)||(update&&!f.includes('/')));
+ bar.hidden=false;bar.max=wanted.length;bar.value=wanted.length-queue.length;
+ let failures=0;
+ async function load(){
+ while(queue.length){
+ const f=queue.shift(),url=new URL(f,base).href,ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),45000);
+ try{
+ const res=await fetch(url,{cache:'reload',signal:ctrl.signal});
+ if(!res.ok||(!f.endsWith('manifest')&&!res.headers.get('Content-Type')?.includes(f.includes('/')?'image/':'html')))throw Error();
+ await cache.put(url,res);bar.value++
+ }catch{failures++}finally{clearTimeout(timer)}
+ info.textContent='已保存 '+bar.value+' / '+bar.max+' 项，请保持页面打开。'
+ }}
+ await Promise.all([load(),load(),load()]);await list();busy=false;display();
+ if(failures)info.textContent+=' '+failures+' 项请求失败，请联网重试。'
+ }catch{info.textContent='保存未完成，请用 Safari 普通窗口联网重试，并检查可用空间。'}
+ finally{busy=false;button.disabled=hd.disabled=remove.disabled=false}
+};
+list().then(async()=>{if(have.size){await ready();if(!busy)hd.checked=full.every(f=>have.has(f))}display()}).catch(()=>{info.textContent='请联网重新保存离线资料。'})
+})();
+</script>
+</div></header>
 <nav><div><a href="#atlas">整机认机 90%</a><a href="#ten">十项动画</a><a href="#intro">从零开始</a><a href="#ear">极耳动画</a><a href="#blue">蓝胶</a><a href="#machines">工艺与机构</a><a href="#cut">切片</a><a href="#z">Z 叠</a><a href="#heat">热压</a><a href="#quiz">自测</a><a href="#start">实拍索引</a><a href="#roll">辊组</a><a href="#stack">膜卷</a><a href="#transfer">交接</a><a href="#rack">层架</a><a href="#end">末端</a><button id="toggle">隐藏标号</button></div></nav><main>
 <section id="intro"><h2>先弄懂机器要做出什么</h2>
 <p>想象把一条长纸带裁成许多张卡片，再把两种卡片交替摞起来。这里有个特别的要求，相邻两张之间都要有一层很薄的隔膜，堆起来还得保持整齐。做完这些，得到的这叠材料叫<strong>极芯</strong>，后面还要经过装配等工序才能成为电池。</p>
