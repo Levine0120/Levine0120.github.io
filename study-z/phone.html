@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>学习室 · 手机加载检查</title>
+<style>body{background:#f5f4ee;font:16px/1.7 system-ui;color:#123842;margin:0;padding:18px}main{max-width:480px;margin:4vh auto;background:white;border-radius:14px;padding:20px}a,button{box-sizing:border-box;font:inherit;display:block;border:0;text-align:center;padding:12px;border-radius:10px;color:white;background:#006965;width:100%;text-decoration:none;margin:12px 0}button{color:#144952;background:#e0efed}progress{width:100%;accent-color:#006965}h1{font-size:24px;margin:0}small{color:#476264}</style>
+<main><h1>手机加载检查</h1><p id="state"></p><a href="./?read=9c1339f">直接进入学习页</a><small>正常学习会按需加载图片。也可在 Wi-Fi 下检查全部图片，约 12.6 MB。检查期间请保持本页打开。</small><button id="check">检查全部图片</button><progress value="0" max="61"></progress><p id="result" role="status"></p></main>
+<script>
+const images=["images/006a90fd840870f23e44.jpg", "images/0ac538fcab705b4852ff.jpg", "images/0c0d1994274c3eee92cc.jpg", "images/0c0d34764344af381865.jpg", "images/0d7941f42bf3702fda8b.jpg", "images/1095c2e258406e7035ff.jpg", "images/10db1cda6306da36b97e.jpg", "images/110397f97b94451a5380.jpg", "images/142320b60e0f111e6eb8.jpg", "images/1af7df68eaa9c8c4f0f3.jpg", "images/1b701dadef03549c4157.jpg", "images/1d8dc38b09280dfe74a7.jpg", "images/1f0d41462bf7889d0ab9.jpg", "images/217a4c0dc907be155dbb.jpg", "images/239f7184f2325c897a60.jpg", "images/2cd462ddb40ab9b007fe.jpg", "images/33d41509533ddd263eaf.jpg", "images/3ab3ae93e7958f9f8e52.jpg", "images/3eaa8436ed03271fc930.jpg", "images/47f80d90b932f24f7e64.jpg", "images/49d2faf784a80ebf1832.jpg", "images/52a48bcc097962e9f515.jpg", "images/535fe7512f0d0b431974.jpg", "images/53c803effa70b9b910c8.jpg", "images/5f876fddf3498fc8f42a.jpg", "images/5fa988c5728e17a85172.jpg", "images/6b273652abadd6e59148.jpg", "images/6b93e5d4befdeab89094.jpg", "images/6c8492b60b1030bfb81e.jpg", "images/79acf4768963ea9dcaf1.jpg", "images/7ba557c2d76eeb0eb7e3.jpg", "images/81bc0f6d0aea95390bd6.jpg", "images/82aec9f11f87a3d00210.jpg", "images/8cacb312222b45ba18de.jpg", "images/8fadd6440f713cdac860.jpg", "images/9d800da090fdf6cd64d6.jpg", "images/9dec70fdb8a6da3c855b.jpg", "images/9e8c788ef17d0b96e295.jpg", "images/9f62fb0a2f94143246cd.jpg", "images/9f7e844d16f75ada84f1.jpg", "images/9fe5d6f38d801dbb1cc2.jpg", "images/a304e77cdf01e8a073da.jpg", "images/a3a830080479a04ad25c.jpg", "images/acc320a210d8e5ebfa91.jpg", "images/b1ed87310b381bee8957.jpg", "images/b21621119597882ac14c.jpg", "images/bca3d749eae982129018.jpg", "images/c08008cdaf195eeb3d72.jpg", "images/c32f5f603dc6f60ecd7d.jpg", "images/c4afa6f54a36ec78a7da.jpg", "images/c71c724a2fd7b5623ce4.jpg", "images/c76b44efb911d9ebe2ff.jpg", "images/d1b9df922f23f1a2f002.jpg", "images/d1bca752e20e1e124b2a.jpg", "images/d44a880d2069f77ae24d.jpg", "images/d543261863e6fcc634fe.jpg", "images/d764456fb37dd909f76d.jpg", "images/dd952b4cd4e9c43462c2.jpg", "images/dddcd91d250bab4370e0.jpg", "images/f211d2ec99b4000bdd52.jpg", "images/fd7b3d881bda77f5a4fa.jpg"], state=document.querySelector('#state'),check=document.querySelector('#check'),progress=document.querySelector('progress'),result=document.querySelector('#result');
+const key=location.hash.slice(1);history.replaceState(null,'',location.pathname);
+async function bind(){
+ try{
+ const digest=async value=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value))),n=>n.toString(16).padStart(2,'0')).join('');
+ if(key&&await digest(key)==='69e57276230cd966c530f52d7347941217f2b8bfde7e7df52cc7367c5e9d3f6c')localStorage.setItem('zStudyPhoneV1',key);
+ const valid=await digest(localStorage.getItem('zStudyPhoneV1')||'')==='69e57276230cd966c530f52d7347941217f2b8bfde7e7df52cc7367c5e9d3f6c';
+ state.textContent=valid?'本浏览器已保存手机授权。加密后请继续使用同一浏览器，避免隐私模式或清除网站数据。':'当前浏览器还没有手机授权。可用手机系统浏览器扫描专属二维码进行绑定。';
+ }catch{state.textContent='浏览器暂时无法保存授权，请使用系统浏览器的普通窗口。'}
+}
+bind();
+let pending=images.slice();
+progress.max=images.length;
+check.onclick=async()=>{
+ check.disabled=true;const queue=pending.slice();pending=[];let done=images.length-queue.length;
+ function show(){progress.value=done-pending.length;result.textContent='已检查 '+done+' / '+images.length+' 张，成功 '+progress.value+' 张。'}
+ show();
+ async function next(){while(queue.length){const url=queue.shift();const image=new Image();try{await new Promise((resolve,reject)=>{const timer=setTimeout(reject,60000);image.onload=()=>{clearTimeout(timer);resolve()};image.onerror=()=>{clearTimeout(timer);reject()};image.src=url})}catch{pending.push(url)}done++;show()}}
+ await Promise.all([next(),next(),next()]);check.disabled=false;check.textContent=pending.length?'重试 '+pending.length+' 张':'全部加载成功，再次检查';if(!pending.length)pending=images.slice()
+}
+</script></html>
